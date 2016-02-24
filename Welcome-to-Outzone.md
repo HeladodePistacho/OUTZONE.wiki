@@ -1,4 +1,4 @@
-###OUTZONE WELCOME PAGE
+##WELCOME PAGE
 
 Out Zone is a 1990 arcade game by Toaplan and distributed in the US by Romstar.
 
