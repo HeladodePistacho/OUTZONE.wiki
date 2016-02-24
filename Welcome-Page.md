@@ -18,4 +18,8 @@ Ferran Martín Vilà: > GitHub: ferranmartinvila
 
 ## Index:
 
-1.[[General Analysis:|https://github.com/HeladodePistacho/OUTZONE/wiki/General-Analysis]]
+1.[[General Analysis|https://github.com/HeladodePistacho/OUTZONE/wiki/General-Analysis]]
+2.[[Design|https://github.com/HeladodePistacho/OUTZONE/wiki/Design]]
+3.[[UI|https://github.com/HeladodePistacho/OUTZONE/wiki/UI]]
+4.[[Audio|https://github.com/HeladodePistacho/OUTZONE/wiki/Audio]]
+5.[[Art|https://github.com/HeladodePistacho/OUTZONE/wiki/Art]]
