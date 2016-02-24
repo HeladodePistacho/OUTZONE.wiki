@@ -1,4 +1,4 @@
-## Mood analysis: 
+## Mood Analysis: 
 
 analysis of the game art mood (humoristic, sci­fi, ...) along with concept art of the game.
 
@@ -6,7 +6,7 @@ analysis of the game art mood (humoristic, sci­fi, ...) along with concept art 
 
 spritesheets that you are going to use in the game for each different element.
 
-­## Level art: 
+## Level Art:
 
 Analysis of each level art and it’s tileset.
 
