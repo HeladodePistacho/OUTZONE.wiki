@@ -18,4 +18,4 @@ Ferran Martín Vilà: > GitHub: ferranmartinvila
 
 ## Index:
 
-1.General Analysis: [https://github.com/HeladodePistacho/OUTZONE/wiki/General-Analysis|GG]
+1.General Analysis: [GG|https://github.com/HeladodePistacho/OUTZONE/wiki/General-Analysis]
