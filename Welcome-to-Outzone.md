@@ -16,4 +16,6 @@ José Antonio García: > GitHub: joss13
 
 Ferran Martín Vilà: > GitHub: ferranmartinvila
 
-## Index
+## Index:
+
+1.General Analysis: (https://github.com/HeladodePistacho/OUTZONE/wiki/General-Analysis)
