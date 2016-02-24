@@ -12,7 +12,7 @@ Out Zone is a run and gun, in which the player controls a soldier who must fight
 
 Èric Solà Vila: GitHub > HeladodePistacho
 
-José Antonio García: > GitHub: joss13
+José Antonio Prieto: > GitHub: joss13
 
 Ferran Martín Vilà: > GitHub: ferranmartinvila
 
