@@ -13,7 +13,7 @@ In the last player goals is where we can find the reason why this games have bec
 
 And finally one of the most notorious aspects is that shoot’em up games don’t have physics, so the user can change the direction with no inertia and enemy shoots are “easier” to dodge because they travel with a constant velocity.
 
-### Rund and gun games:
+### Run and gun games:
 
 Once we have defined the shoot’em up games let’s see the special aspects of the subgenre run and gun.
 
