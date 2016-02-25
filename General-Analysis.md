@@ -16,7 +16,7 @@ Once we have defined the shoot’em up games let’s see the special aspects of 
 Run and gun genre describes a shoot’em up game in which the protagonist fights of food sometimes with the ability to jump.  This kind of games may use side scrolling, vertical scrolling or isometric viewports and may feature multidirectional movement. 
 
 Considering that the user avatar can only move in a two-dimensional universe, developers use this to create a lot of obstacles that hinder the travel along the map like holes and walls, or sometimes can be useful to protect of enemy attacks.
-
+![OutZone Screenshoot]().
 
 
 ### ­History of the game: 
