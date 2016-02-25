@@ -1,10 +1,17 @@
 ### Genre:
 Out Zone is a run and gun video game, a subgenre of the shoot’em up video games. 
+
 In the shoot'em up games the player takes control of the main character and tries to shoot a large number of enemies while dodge their attacks. 
+
 There isn't a list with all the features to make a shoot'em up but there are some aspects that all the games respect. Shoot’em up games are usually viewed from a top-down or side-view perspective, you defeat a large number of enemies, user avatar is some kind of war vehicle or solider, the user have a variety of ranged weapons and power-ups for upgrade his avatar. The most important player’s goals are shoot as quickly as possible anything that moves, react fast, memorize enemy attack patterns and dodge enemy attacks.
+
 And finally one of the most notorious aspects is that shoot’em up games don’t have physics, so the user can change the direction with no inertia and enemy shoots are “easier” to dodge because they travel with a constant velocity.
+
 Once we have defined the shoot’em up games let’s see the special aspects of the subgenre run and gun.
-Run and gun genre describes a shoot’em up game in which the protagonist fights of food sometimes with the ability to jump.  Run and gun games may use side scrolling, vertical scrolling or isometric viewports and may feature multidirectional movement. Considering that the user avatar can only move in a two-dimensional universe, developers use this to create a lot of obstacles that hinder the travel along the map like holes and walls, or sometimes can be useful to protect of enemy attacks.
+
+Run and gun genre describes a shoot’em up game in which the protagonist fights of food sometimes with the ability to jump.  This kind of games may use side scrolling, vertical scrolling or isometric viewports and may feature multidirectional movement. 
+
+Considering that the user avatar can only move in a two-dimensional universe, developers use this to create a lot of obstacles that hinder the travel along the map like holes and walls, or sometimes can be useful to protect of enemy attacks.
 
 
 
