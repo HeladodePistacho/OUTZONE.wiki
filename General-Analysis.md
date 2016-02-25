@@ -5,6 +5,8 @@ In the shoot'em up games the player takes control of the main character and trie
 
 There isn't a list with all the features to make a shoot'em up but there are some aspects that all the games respect. Shoot’em up games are usually viewed from a top-down or side-view perspective, you defeat a large number of enemies, user avatar is some kind of war vehicle or solider, the user have a variety of ranged weapons and power-ups for upgrade his avatar. The most important player’s goals are shoot as quickly as possible anything that moves, react fast, memorize enemy attack patterns and dodge enemy attacks.
 
+In the last player goals is where we can find the reason why this games have become so popular, because shoot the enemies at the same time you dodge the large number of shoots that are coming to you is so difficult but if you do it is exciting.
+
 And finally one of the most notorious aspects is that shoot’em up games don’t have physics, so the user can change the direction with no inertia and enemy shoots are “easier” to dodge because they travel with a constant velocity.
 
 Once we have defined the shoot’em up games let’s see the special aspects of the subgenre run and gun.
