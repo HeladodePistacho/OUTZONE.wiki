@@ -3,8 +3,8 @@ Out Zone is a run and gun video game, a subgenre of the shoot’em up video game
 
 In the shoot'em up games the player takes control of the main character and tries to shoot a large number of enemies while dodge their attacks. 
 
-There isn't a list with all the features to make a shoot'em up but there are some aspects that all the games respect. Shoot’em up games are usually viewed from a top-down or side-view perspective, you defeat a large number of enemies, user avatar is some kind of war vehicle or solider, the user have a variety of ranged weapons and power-ups for upgrade his avatar. The most important player’s goals are shoot as quickly as possible anything that moves, react fast, memorize enemy attack patterns and dodge enemy 
-![OutZone screenshoot with a lage number of shoots](attacks.https://github.com/HeladodePistacho/OUTZONE/blob/master/OZ_screenshoot_1.png)
+There isn't a list with all the features to make a shoot'em up but there are some aspects that all the games respect. Shoot’em up games are usually viewed from a top-down or side-view perspective, you defeat a large number of enemies, user avatar is some kind of war vehicle or solider, the user have a variety of ranged weapons and power-ups for upgrade his avatar. The most important player’s goals are shoot as quickly as possible anything that moves, react fast, memorize enemy attack patterns and dodge enemy attaks.
+![OutZone screenshoot ](attacks.https://github.com/HeladodePistacho/OUTZONE/blob/master/OZ_screenshoot_1.png)
 
 In the last player goals is where we can find the reason why this games have become so popular, because shoot the enemies at the same time you dodge the large number of shoots that are coming to you is so difficult but if you do it is exciting.
 
