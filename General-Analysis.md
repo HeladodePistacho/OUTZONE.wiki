@@ -25,6 +25,50 @@ Considering that the user avatar can only move in a two-dimensional universe, de
 
 
 ### ­History of the game: 
-Original creators, versions, date of release, etc.
+##### Original creators: 
+* Toaplan
+
+##### Distributors:
+* Toaplan (Japan)
+* Romstar (North America and Europe)
+
+##### Date of release:
+* 1990
+
+##### Versions:
+* Only Arcade machine
+
+##### Composer:
+* Tatsuya Uemura
+
+##### Cabinet:
+* Upright
+
+* ###### Monitor:
+   Orientation: Vertical
+
+   Type: Raster resolution (240 x 320)
+
+   Palette Colors: 2048
+
+* CPU: Motorolla 68000(16/32 bit)
+
+* Control Panel Layout: Multiple Player
+
+* Number of Simultaneous Players: 2
+
+* Maximum number of Players: 2
+
+* ###### Controls:
+
+    Joystick: 8-way
+
+    Buttons: 2 (Shoot,Bomb)
+
+* Sound: Amplified Mono
+
+![Outzone Arcade Machine](http://www.arcade-museum.com/images/118/1187648210.jpg)
+
+
 
 [[Return to Welcome Page|https://github.com/HeladodePistacho/OUTZONE/wiki/Welcome-Page]]
