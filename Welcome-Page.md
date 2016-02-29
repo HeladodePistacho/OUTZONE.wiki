@@ -16,6 +16,8 @@ José Antonio Prieto: > GitHub: joss13
 
 Ferran Martín Vilà: > GitHub: ferranmartinvila
 
+Sergio Jiménez Herrera: > GitHub: 
+
 ## Index:
 
 1 . [[General Analysis|https://github.com/HeladodePistacho/OUTZONE/wiki/General-Analysis]]
