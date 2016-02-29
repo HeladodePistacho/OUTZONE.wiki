@@ -16,7 +16,7 @@ José Antonio Prieto: > GitHub: joss13
 
 Ferran Martín Vilà: > GitHub: ferranmartinvila
 
-Sergio Jiménez Herrera: > GitHub: 
+Sergio Jiménez Herrera: > GitHub: sergiojc1
 
 ## Index:
 
