@@ -26,11 +26,15 @@ Considering that the user avatar can only move in a two-dimensional universe, de
 
 ### ­History of the game: 
 ##### Original creators: 
-* Toaplan
+* Toaplan: 
+
+Was a game developer company from japan, founded in 1984 and declared in bankruptcy in 1994, they used to create some famous scrolling shooters and other arcade games
 
 ##### Distributors:
 * Toaplan (Japan)
-* Romstar (North America and Europe)
+* Romstar (North America and Europe): 
+
+Was a game distributor company from the USA that was founded in 1984. They started as the american distributor for SNK but then other companies as Taito, Toaplan, Capcom and Seta used their services. Romstar was closed on 1992.
 
 ##### Date of release:
 * 1990
