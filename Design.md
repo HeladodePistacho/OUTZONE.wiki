@@ -85,7 +85,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ##Level 1:
 
-#Difficulty: Easy
+###Difficulty: Easy
 
 -Energy Boxes:
 
