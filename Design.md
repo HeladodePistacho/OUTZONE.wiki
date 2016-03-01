@@ -87,7 +87,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ###Difficulty: Easy
 
-- Energy Boxes:
+-Energy Boxes:
 
 + At the first level appear a totally of 6 energy contents.
 
@@ -101,7 +101,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Inside the boss scene.
 
-text** Change Boxes:
+-Change Boxes:
 
 + At the first level appear a totally of 5 energy contents.
 
