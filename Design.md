@@ -6,7 +6,7 @@ Regular pickups:
 
 Simple Powerups and bombs appear by destroying various enemies, at semi-random locations in the game. Enemies that deliver bonuses usually appear as the only red enemy in a squadron. But sometimes there are other enemies that also offer pickups.
 
-PowerUp: A notable upgrade for the weapon that the player is using at the moment he get it. Normal weapons can be ![Super_Burner PowerUp](https://github.com/HeladodePistacho/OUTZONE/blob/master/Super_Burner.gif)upgraded three times and super weapons cannot be upgraded. The Power up change the damage and the bullets of the weapon upgraded.
+PowerUp![Super_Burner PowerUp](https://github.com/HeladodePistacho/OUTZONE/blob/master/Super_Burner.gif): A notable upgrade for the weapon that the player is using at the moment he get it. Normal weapons can be upgraded three times and super weapons cannot be upgraded. The Power up change the damage and the bullets of the weapon upgraded.
 
 ![Super_Burner PowerUp](https://github.com/HeladodePistacho/OUTZONE/blob/master/Super_Burner.gif)
 
