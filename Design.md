@@ -9,6 +9,7 @@ Simple Powerups and bombs appear by destroying various enemies, at semi-random l
 PowerUp:
 
 A notable upgrade for the weapon that the player is using at the moment he get it. Normal weapons can be upgraded three times and super weapons cannot be upgraded. The Power up change the damage and the bullets of the weapon upgraded.
+
 In game:![powerup](https://github.com/HeladodePistacho/OUTZONE/blob/master/powerup.gif)
 
 Bomb:
