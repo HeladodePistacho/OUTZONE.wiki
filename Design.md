@@ -6,13 +6,13 @@
 
 Simple Powerups and bombs appear by destroying various enemies, at semi-random locations in the game. Enemies that deliver bonuses usually appear as the only red enemy in a squadron. But sometimes there are other enemies that also offer pickups.
 
-###PowerUp:
++ ###PowerUp:
 
 A notable upgrade for the weapon that the player is using at the moment he get it. Normal weapons can be upgraded three times and super weapons cannot be upgraded. The Power up change the damage and the bullets of the weapon upgraded.
 
 ![powerup](https://github.com/HeladodePistacho/OUTZONE/blob/master/powerup.gif)
 
-###Bomb:
++ ###Bomb:
 
 Every player starts with three bombs and can get a max number of ten. Every bomb pickup adds one to your total bombs.
 
@@ -20,13 +20,13 @@ Every player starts with three bombs and can get a max number of ten. Every bomb
 
 Energy and Change contents appear at specific zones of the maps and if you die they reappear from the zone you start the game. There are always a Energy and Change content before a boss battle.
 
-###Energy Contents:
++ ###Energy Contents:
 
 This futuristic box contains an Energy recharge. Energy recharges are the most important object of the game. So this objects wouldn’t give you upgrades or extra lives but will partially restore your energy bar, in other words your life. If your energy tank is empty before finish the level your character will start to go slower and finally die.
 
 ![Energy](https://github.com/HeladodePistacho/OUTZONE/blob/master/energy.gif)
 
-###Change Contents:
++ ###Change Contents:
 
 This metallic box contains a Change object. This object change the multidirectional mini gun for the fixed three-way shotgun or the reverse. Here is where the player have to choose between a more focus damaging machinegun useful in some scenes or a large rang but less damaging shotgun useful in other scenes like open fields.
 
