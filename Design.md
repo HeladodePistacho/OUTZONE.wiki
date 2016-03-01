@@ -6,17 +6,21 @@
 
 Simple Powerups and bombs appear by destroying various enemies, at semi-random locations in the game. Enemies that deliver bonuses usually appear as the only red enemy in a squadron. But sometimes there are other enemies that also offer pickups.
 
+
 + PowerUp:
 
 A notable upgrade for the weapon that the player is using at the moment he get it. Normal weapons can be upgraded three times and super weapons cannot be upgraded. The Power up change the damage and the bullets of the weapon upgraded.
 
 ![powerup](https://github.com/HeladodePistacho/OUTZONE/blob/master/powerup.gif)
 
+
 + Bomb:
 
 Every player starts with three bombs and can get a max number of ten. Every bomb pickup adds one to your total bombs.
 
 ![bomb](https://github.com/HeladodePistacho/OUTZONE/blob/master/bomb.gif)
+
+
 
 Energy and Change contents appear at specific zones of the maps and if you die they reappear from the zone you start the game. There are always a Energy and Change content before a boss battle.
 
