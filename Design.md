@@ -101,7 +101,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Inside the boss scene.
 
-- Change Boxes:
+text** Change Boxes:
 
 + At the first level appear a totally of 5 energy contents.
 
