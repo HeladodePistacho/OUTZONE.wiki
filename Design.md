@@ -89,31 +89,31 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 -Energy Pickups:
 
-+At the first level appear a totally of 6 energy contents.
++ At the first level appear a totally of 6 energy contents.
 
-+At the principle of the level next to the first short pass.
++ At the principle of the level next to the first short pass.
 
-+Just before the second short pass in a column zone.
++ Just before the second short pass in a column zone.
 
-+Next to the third short pass in a columns zone.
++ Next to the third short pass in a columns zone.
 
-+Just before pass the walls of the boss.
++ Just before pass the walls of the boss.
 
-+Inside the boss scene.
++ Inside the boss scene.
 
 **Change Pickups:
 
-+At the first level appear a totally of 5 energy contents.
++ At the first level appear a totally of 5 energy contents.
 
-+At the principle of the level next to the first short pass.
++ At the principle of the level next to the first short pass.
 
-+Before the second short pass in a column zone.
++ Before the second short pass in a column zone.
 
-+Between the second and the third short pass.
++ Between the second and the third short pass.
 
-+Next to the third short pass in a turrets zone.
++ Next to the third short pass in a turrets zone.
 
-+Inside the boss scene.
++ Inside the boss scene.
 
 
 [[Return to Welcome Page|https://github.com/HeladodePistacho/OUTZONE/wiki/Welcome-Page]]
