@@ -81,6 +81,8 @@ The original cabinet it was poorly distributed, luckily for us, a company called
 Founded on the original UltraCade multi-game platform that Foley's design team developed in the mid-1990s, featuring multiple classic arcade games emulated on PC hardware running proprietary operating system and emulation code...
 In July 2009 a grand jury indicted David R. Foley on 35 counts, claiming that he sold counterfeited game packs for the UltraCade platform. On January 9, 2012, Foley pleaded guilty to conspiracy charges related to sales of UltraCade game software and making false statements on loan applications while all claims of counterfeiting were dropped"
 
+Currently still they sold in three screen sizes(19", 27", 33) and include 86 games,and a version of cocktail table.
+
 ![UltraCade cabinet](http://i.kinja-img.com/gawker-media/image/upload/s--rpMmltmx--/18hfeh76k6ayvjpg.jpg)
 
 [[Return to Welcome Page|https://github.com/HeladodePistacho/OUTZONE/wiki/Welcome-Page]]
