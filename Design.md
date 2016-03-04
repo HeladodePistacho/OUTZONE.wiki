@@ -90,31 +90,31 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 -Energy Pickups:
 
-+At the first level there are a totally of 6 energy contents.
++ At the first level there are a totally of 6 energy contents.
 
-+At the principle of the level next to the first short pass.
++ At the principle of the level next to the first short pass.
 
-+Just before the second short pass in a column zone.
++ Just before the second short pass in a column zone.
 
-+Next to the third short pass in a columns zone.
++ Next to the third short pass in a columns zone.
 
-+Just before pass the walls of the boss.
++ Just before pass the walls of the boss.
 
-+Inside the boss scene.
++ Inside the boss scene.
 
 -Change Pickups:
 
-+At the first level there are a totally of 5 energy contents.
++ At the first level there are a totally of 5 energy contents.
 
-+At the principle of the level next to the first short pass.
++ At the principle of the level next to the first short pass.
 
-+Before the second short pass in a column zone.
++ Before the second short pass in a column zone.
 
-+Between the second and the third short pass.
++ Between the second and the third short pass.
 
-+Next to the third short pass in a turrets zone.
++ Next to the third short pass in a turrets zone.
 
-+Inside the boss scene.
++ Inside the boss scene.
 
 
 ##Level 2:
@@ -129,39 +129,39 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 +Next to the first wall.
 
-+At the beginning of the first zone of holes.
++ At the beginning of the first zone of holes.
 
-+There are two together at the beginning of the labyrinth.
++ There are two together at the beginning of the labyrinth.
 
-+Inside the labyrinth near a big metallic container.
++ Inside the labyrinth near a big metallic container.
 
-+Next to the labyrinth, in an open field.
++ Next to the labyrinth, in an open field.
 
-+At the end of the open field.
++ At the end of the open field.
 
-+At the beginning of the second zone of holes, next to the open field.
++ At the beginning of the second zone of holes, next to the open field.
 
-+At the end of the second zone of holes, inside the boss scene.
++ At the end of the second zone of holes, inside the boss scene.
 
 -Change Pickups:
 
-+At the second level there are a totally of 10 energy contents.
++ At the second level there are a totally of 10 energy contents.
 
-+At the principle of the level near an orange tank.
++ At the principle of the level near an orange tank.
 
-+At the principle of the level before a wall covered by turrets.
++ At the principle of the level before a wall covered by turrets.
 
-+Next to the first wall.
++ Next to the first wall.
 
-+There are three together at the beginning of the labyrinth.
++ There are three together at the beginning of the labyrinth.
 
-+Next to the labyrinth, in an open field.
++ Next to the labyrinth, in an open field.
 
-+At the end of the open field.
++ At the end of the open field.
 
-+At the beginning of the second zone of holes, next to the open field.
++ At the beginning of the second zone of holes, next to the open field.
 
-+At the end of the second zone of holes, inside the boss scene.
++ At the end of the second zone of holes, inside the boss scene.
 
 ##Level 3:
 
@@ -169,169 +169,283 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 -Energy Pickups:
 
-+At the third level there are a totally of 10 energy contents.
++ At the third level there are a totally of 10 energy contents.
 
-+At the principle of the level between two holes with magma.
++ At the principle of the level between two holes with magma.
 
-+At the end of the magma holes zone.
++ At the end of the magma holes zone.
 
-+Between the laser room and the labyrinth.
++ Between the laser room and the labyrinth.
 
-+At the beginning of the labyrinth.
++ At the beginning of the labyrinth.
 
-+At the end of the labyrinth.
++ At the end of the labyrinth.
 
-+In a open field before the labyrinth.
++ In a open field before the labyrinth.
 
-+At the middle of the second labyrinth.
++ At the middle of the second labyrinth.
 
-+At the end of the second labyrinth before the second magma holes zone.
++ At the end of the second labyrinth before the second magma holes zone.
 
-+At the beginning of the second magma holes zone.
++ At the beginning of the second magma holes zone.
 
-+At the end of the second magma holes zone, inside the boss scene.
++ At the end of the second magma holes zone, inside the boss scene.
 
 -Change Pickups:
-At the third level there are a totally of 12 energy contents.
-Just at the principle of the level.
-•At the principle of the level next to a hole full of magma.
-At the end of the magma holes zone.
-There are four together inside a room guarded for laser turrets.
-Between the laser room and the labyrinth.
-At the beginning of the labyrinth.
-At the end of the labyrinth.
-There are two together in an open field before the second labyrinth.
-At the middle of the second labyrinth.
-At the end of the second labyrinth before the second magma holes zone.
-At the end of the second magma holes zone, inside the boss scene.
+
++ At the third level there are a totally of 12 energy contents.
+
++ Just at the principle of the level.
+
++ At the principle of the level next to a hole full of magma.
+
++ At the end of the magma holes zone.
+
++ There are four together inside a room guarded for laser turrets.
+
++ Between the laser room and the labyrinth.
+
++ At the beginning of the labyrinth.
+
++ At the end of the labyrinth.
+
++ There are two together in an open field before the second labyrinth.
+
++ At the middle of the second labyrinth.
+
++ At the end of the second labyrinth before the second magma holes zone.
+
++ At the end of the second magma holes zone, inside the boss scene.
 
 
+##Level 4:
 
-Level 4:
-Difficulty: Hard
+###Difficulty: Hard
+
 -Energy Pickups:
-At the fourth level there are a totally of 9 energy contents.
-At the beginning of the level inside the first zone of holes.
-At the end of the first zone of holes, inside the first open field.
-At the end of the first open field just before the first labyrinth.
-At the end of the first labyrinth, at the beginning of the first platform zone.
-Next to the platform zone.
-Inside the conveyor belt.
-Next to the conveyor belt.
-At the end of the second labyrinth before the second platform zone.
-Between the second platform zone and the third labyrinth.
+
++ At the fourth level there are a totally of 9 energy contents.
+
++ At the beginning of the level inside the first zone of holes.
+
++ At the end of the first zone of holes, inside the first open field.
+
++ At the end of the first open field just before the first labyrinth.
+
++ At the end of the first labyrinth, at the beginning of the first platform zone.
+
++ Next to the platform zone.
+
++ Inside the conveyor belt.
+
++ Next to the conveyor belt.
+
++ At the end of the second labyrinth before the second platform zone.
+
++ Between the second platform zone and the third labyrinth.
+
 
 -Change Pickups:
-At the fourth level there are a totally of 13 energy contents.
-Just at the principle of the level near a metallic wall.
-At the beginning of the level inside the first zone of holes.
-At the end of the first zone of holes.
-Inside the first open field.
-At the end of the first open field just before the first labyrinth.
-At the end of the first labyrinth, at the beginning of the first platform zone.
-Inside the first platform zone.
-Next to the conveyor belt.
-At the end of the second labyrinth before the second platform zone.
-Between the second platform zone and the third labyrinth.
-Inside the third labyrinth.
-There are two together at the end of the third labyrinth, inside the boss scene.
 
++ At the fourth level there are a totally of 13 energy contents.
 
++ Just at the principle of the level near a metallic wall.
+
++ At the beginning of the level inside the first zone of holes.
+
++ At the end of the first zone of holes.
+
++ Inside the first open field.
+
++ At the end of the first open field just before the first labyrinth.
+
++ At the end of the first labyrinth, at the beginning of the first platform zone.
+
++ Inside the first platform zone.
+
++ Next to the conveyor belt.
+
++ At the end of the second labyrinth before the second platform zone.
+
++ Between the second platform zone and the third labyrinth.
+
++ Inside the third labyrinth.
+
++ There are two together at the end of the third labyrinth, inside the boss scene.
 
 
 ##Level 5:
+
 ###Difficulty: Hard
+
 -Energy Pickups:
-At the fifth level there are a totally of 9 energy contents.
-At the principle of the level inside the first mechanic snakes zone.
-Inside the mechanic snakes zone, behind a mechanic snake spawn.
-Inside the mechanic snakes zone, behind a two faced mechanic snake spawn at the center of the map.
-Inside the mechanic snakes zone, between two mechanic snake spawns.
-At the end of the mechanic snakes zone.
-There are three inside the platform zone both are in little fixed platforms surrounded by two in constant movement.
-Between the platform zone and the railway platform.
-In the railway platform, inside the boss scene.
+
++ At the fifth level there are a totally of 9 energy contents.
+
++ At the principle of the level inside the first mechanic snakes zone.
+
++ Inside the mechanic snakes zone, behind a mechanic snake spawn.
+
++ Inside the mechanic snakes zone, behind a two faced mechanic snake spawn at the center of the map.
+
++ Inside the mechanic snakes zone, between two mechanic snake spawns.
+
++ At the end of the mechanic snakes zone.
+
++ There are three inside the platform zone both are in little fixed platforms surrounded by two in constant movement.
+
++ Between the platform zone and the railway platform.
+
++ In the railway platform, inside the boss scene.
 
 -Change Pickups:
-At the fifth level there are a totally of 13 energy contents.
-At the principle of the level inside the first mechanic snakes zone.
-Inside the mechanic snakes zone, behind a mechanic snake spawn.
-Inside the mechanic snakes zone, behind a two faced mechanic snake spawn at the center of the map.
-At the beginning of the first platform zone, just at the first fixed platform.
-Inside the platform zone next to the third platform.
-Inside the platform zone next to the fourth platform.
-There are four inside the platform zone both are in little fixed platforms surrounded by two in constant movement.
-Between the platform zone and the railway platform.
-In the railway platform, inside the boss scene.
 
++ At the fifth level there are a totally of 13 energy contents.
+
++ At the principle of the level inside the first mechanic snakes zone.
+
++ Inside the mechanic snakes zone, behind a mechanic snake spawn.
+
++ Inside the mechanic snakes zone, behind a two faced mechanic snake spawn at the center of the map.
+
++ At the beginning of the first platform zone, just at the first fixed platform.
+
++ Inside the platform zone next to the third platform.
+
++ Inside the platform zone next to the fourth platform.
+
++ There are four inside the platform zone both are in little fixed platforms surrounded by two in constant movement.
+
++ Between the platform zone and the railway platform.
+
++ In the railway platform, inside the boss scene.
 
 
 ##Level 6:
+
 ###Difficulty: Hard
+
 -Energy Pickups:
-At the sixth level there are a totally of 14 energy contents.
-Before two automatic doors, inside the first labyrinth.
-At the end of the first labyrinth.
-Just next to the first labyrinth in an open field.
-At the principle of the second labyrinth next to the open field.
-Inside the second labyrinth, just next to the first wall.
-Inside the passage of offensive walls next to the first wall.
-Inside the passage of offensive walls next to the seventh wall.
-At the end of the passage of offensive walls and at the beginning of the second open field. 
-At the second wall next to the passage of offensive walls.
-There are two practically together at the principle of the third labyrinth. One is in the south face of the wall and the other in the north face.
-Inside the fourth labyrinth next to the second automatic door.
-Inside the fourth labyrinth just before the fifth automatic door.
-At the end of the fourth labyrinth inside the boss scene.
+
++ At the sixth level there are a totally of 14 energy contents.
+
++ Before two automatic doors, inside the first labyrinth.
+
++ At the end of the first labyrinth.
+
++ Just next to the first labyrinth in an open field.
+
++ At the principle of the second labyrinth next to the open field.
+
++ Inside the second labyrinth, just next to the first wall.
+
++ Inside the passage of offensive walls next to the first wall.
+
++ Inside the passage of offensive walls next to the seventh wall.
+
++ At the end of the passage of offensive walls and at the beginning of the second open field. 
+
++ At the second wall next to the passage of offensive walls.
+
++ There are two practically together at the principle of the third labyrinth. One is in the south face of the wall and the other in the north face.
+
++ Inside the fourth labyrinth next to the second automatic door.
+
++ Inside the fourth labyrinth just before the fifth automatic door.
+
++ At the end of the fourth labyrinth inside the boss scene.
 
 -Change Pickups:
-At the sixth level there are a totally of 13 energy contents.
-At the beginning of the level before two automatic doors.
-Inside the first labyrinth, in the middle of the road.
-At the principle of the second labyrinth next to the open field.
-Inside the second labyrinth, between the holes before the turrets.
-Just next to the turrets, before the passage of offensive walls.
-There are two together inside the passage of offensive walls next to the fourth wall.
-At the end of the passage of offensive walls and at the beginning of the second open field. 
-At the second wall next to the passage of offensive walls.
-At the third wall next to the passage of offensive walls.
-At the principle of the third labyrinth.
-Inside the fourth labyrinth at the left side of the fourth automatic door.
-Inside the fourth labyrinth next to the fifth automatic door, between two holes.
-At the end of the fourth labyrinth inside the boss scene.
+
++ At the sixth level there are a totally of 13 energy contents.
+
++ At the beginning of the level before two automatic doors.
+
++ Inside the first labyrinth, in the middle of the road.
+
++ At the principle of the second labyrinth next to the open field.
+
++ Inside the second labyrinth, between the holes before the turrets.
+
++ Just next to the turrets, before the passage of offensive walls.
+
++ There are two together inside the passage of offensive walls next to the fourth wall.
+
++ At the end of the passage of offensive walls and at the beginning of the second open field. 
+
++ At the second wall next to the passage of offensive walls.
+
++ At the third wall next to the passage of offensive walls.
+
++ At the principle of the third labyrinth.
+
++ Inside the fourth labyrinth at the left side of the fourth automatic door.
+
++ Inside the fourth labyrinth next to the fifth automatic door, between two holes.
+
++ At the end of the fourth labyrinth inside the boss scene.
 
 ##Level 7:
+
 ###Difficulty: Hard
+
 -Energy Pickups:
-At the seventh level there are a totally of 13 energy contents.
-At the wall of the second armed conveyor belt
-Inside the first holes zone just next the first big hole.
-Next the second open field, just in the wall before the passage with capsules.
-Next to the passage with capsules at the left side of the wall that spawn enemies.
-At the end of the first labyrinth.
-Inside the third open field where the fifth enemy spawns.
-At the end of the third open field.
-Inside the second holes zone between the sixth red container and a hole.
-At the end of the second holes zone, in an open field.
-At the middle point of the third open field.
-There are three together at the end of the third open field, inside the boss scene.
+
++ At the seventh level there are a totally of 13 energy contents.
+
++ At the wall of the second armed conveyor belt
+
++ Inside the first holes zone just next the first big hole.
+
++ Next the second open field, just in the wall before the passage with capsules.
+
++ Next to the passage with capsules at the left side of the wall that spawn enemies.
+
++ At the end of the first labyrinth.
+
++ Inside the third open field where the fifth enemy spawns.
+
++ At the end of the third open field.
+
++ Inside the second holes zone between the sixth red container and a hole.
+
++ At the end of the second holes zone, in an open field.
+
++ At the middle point of the third open field.
+
++ There are three together at the end of the third open field, inside the boss scene.
 	
 -Change Pickups:
-At the seventh level there are a totally of 15 energy contents.
-At the beginning of the level, in the first open field.
-Next to the open field at the wall of the first armed conveyor belt.
-Between the third armed conveyor belt and the first zone with holes.
-Next the second open field, just in the wall before the passage with capsules.
-Next to the passage with capsules at the right side of the wall that spawn enemies.
-Between the wall that spawn enemies and the first labyrinth.
-At the beginning of the third open field.
-Inside the third open field where the third enemy spawns.
-Inside the third open field where the fifth enemy spawns.
-At the end of the third open field.
-Inside the second holes zone next to the third open field, near the third and fourth red containers that spawn enemies.
-At the end of the second holes zone, in an open field.
-At the middle point of the third open field.
-At the end of the third open field, inside the boss scene.
+
++ At the seventh level there are a totally of 15 energy contents.
+
++ At the beginning of the level, in the first open field.
+
++ Next to the open field at the wall of the first armed conveyor belt.
+
++ Between the third armed conveyor belt and the first zone with holes.
+
++ Next the second open field, just in the wall before the passage with capsules.
+
++ Next to the passage with capsules at the right side of the wall that spawn enemies.
+
++ Between the wall that spawn enemies and the first labyrinth.
+
++ At the beginning of the third open field.
+
++ Inside the third open field where the third enemy spawns.
+
++ Inside the third open field where the fifth enemy spawns.
+
++ At the end of the third open field.
+
++ Inside the second holes zone next to the third open field, near the third and fourth red containers that spawn enemies.
+
++ At the end of the second holes zone, in an open field.
+
++ At the middle point of the third open field.
+
++ At the end of the third open field, inside the boss scene.
 
 
 [[Return to Welcome Page|https://github.com/HeladodePistacho/OUTZONE/wiki/Welcome-Page]]
