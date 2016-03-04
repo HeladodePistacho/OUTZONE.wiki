@@ -323,7 +323,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ##Level 6:
 
-###Difficulty: Hard
+###Difficulty: Advanced
 
 -Energy Pickups:
 
@@ -387,7 +387,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ##Level 7:
 
-###Difficulty: Hard
+###Difficulty: Insane
 
 -Energy Pickups:
 
