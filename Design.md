@@ -123,11 +123,11 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 -Energy Pickups:
 
-+At the second level there are a totally of 10 energy contents.
++ At the second level there are a totally of 10 energy contents.
 
-+At the principle of the level near an orange tank.
++ At the principle of the level near an orange tank.
 
-+Next to the first wall.
++ Next to the first wall.
 
 + At the beginning of the first zone of holes.
 
