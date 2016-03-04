@@ -7,7 +7,7 @@ The original composer is Tatsuya Uemura.
 
 The next songlist include the information of each track and when its sounds.
 
-001 Coin (Credit)
+001 - Coin (Credit)
 #002 Operation (Start) - To the Earth (Ver. 1.0) (Chapter 1)
 #006 To the Earth (Ver1.0) (Chapter 1)
 #008 Pump Them with Bullets (Chapter 2)
