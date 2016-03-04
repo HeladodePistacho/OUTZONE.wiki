@@ -73,6 +73,13 @@ Was a game distributor company from the USA that was founded in 1984. They start
 
 ![Outzone Arcade Machine](http://www.arcade-museum.com/images/118/1187648210.jpg)
 
+## Other info
 
+The original cabinet it was poorly distributed, luckily for us, a company called Hyperware released this game (and many many others) on a single cabinet called Ultracade.
+"UltraCade Technologies, also known simply as UltraCade, was a computer and video game hardware company, founded in 2002 by David R. Foley.
+Founded on the original UltraCade multi-game platform that Foley's design team developed in the mid-1990s, featuring multiple classic arcade games emulated on PC hardware running proprietary operating system and emulation code...
+In July 2009 a grand jury indicted David R. Foley on 35 counts, claiming that he sold counterfeited game packs for the UltraCade platform. On January 9, 2012, Foley pleaded guilty to conspiracy charges related to sales of UltraCade game software and making false statements on loan applications while all claims of counterfeiting were dropped"
+
+![UltraCade cabinet](http://i.kinja-img.com/gawker-media/image/upload/s--rpMmltmx--/18hfeh76k6ayvjpg.jpg)
 
 [[Return to Welcome Page|https://github.com/HeladodePistacho/OUTZONE/wiki/Welcome-Page]]
