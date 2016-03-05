@@ -1,5 +1,6 @@
 #Narrative structure: 
 
+
 #Gameplay:
 
 ##Regular pickups:
