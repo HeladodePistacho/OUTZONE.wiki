@@ -213,6 +213,21 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ###Difficulty: Medium
 
+###Enemies:
+
++ Grey Armed Tank: Mid-size tank with a medium speed movement. It have a metal cuirass that break when you shoot it and the enemy enter in an offensive mode. This enemy with cuirass shoots a triple way shotgun of blue bullets and without the cuirass it shoots bursts of four basic enemy bullets.
+
++ Gold Solider: The evolution of the basic robots with simply more life. They shoot basic enemy bullets.
+
++ Golden Tank: Mid-size tank that only moves horizontally with a medium speed movement. It have a medium life and shoot two basic enemy bullets with a fast fire range.
+
++ Large Green Snake: A mechanic snake composed for five spheres it have a high speed movement. Every sphere shoots a basic enemy bullet when the snake jumps out of the lava. 
+
++ Purple Robot: An advanced version of the Gray robot whit more live and fire rate. The speed movement is the same. Shoot basic enemy bullets.
+
++ Laser Machine (Boss): A big-size tank that really don’t move. It have to lasers that moves and cut the battle zone, then the player have less space for doge the shoots. It shoots fire spirals with a medium speed movement but as they rotate it seems that they go faster. This boss spawns little green tanks that have a medium speed movement and fire range. This tanks die with one basic shoot but this added to the large life of the boss it makes it a little difficult.
+
+
 -Energy Pickups:
 
 + At the third level there are a totally of 10 energy contents.
