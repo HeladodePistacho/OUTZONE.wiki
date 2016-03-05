@@ -18,6 +18,8 @@ Ferran Martín Vilà: > GitHub: ferranmartinvila
 
 Sergio Jiménez Herrera: > GitHub: sergiojc1
 
+Víctor Pallàs Herrera: > GitHub: Ma7rixone
+
 ## Index:
 
 1 . [[General Analysis|https://github.com/HeladodePistacho/OUTZONE/wiki/General-Analysis]]
