@@ -28,6 +28,29 @@ The energy in the game is a counter which decreases with the past of the time, w
 
 The Lives Counter says how many lives do you have. When you lose a live you restart a checkpoint behind you died, when you lose all your lives, the game ask you for credits. If you still playing the appear point will be two checkpoints behind you died, if you don't the menu screen will appear.
 
+######Puntuation: ![points](https://github.com/HeladodePistacho/OUTZONE/blob/master/Puntuacio.png) ![top](https://github.com/HeladodePistacho/OUTZONE/blob/master/Puntuaciotop.png)
+
+This shows the points that each player have, you gain points killing enemies, passing each level or picking bombs. If you reach the top puntuation automatically this will actualize to yours
+
+######Joint Button: ![2pbut](https://github.com/HeladodePistacho/OUTZONE/blob/master/2Pbutton.png)
+
+This advice only appears when you are playing alone, if someone joints the game automatically will appear his information where this button is, and a new alied character will appear, like the main character but, with red clothes.
+
+######Bombs: ![bomb](https://github.com/HeladodePistacho/OUTZONE/blob/master/bomba.png)
+
+This image is used as a visual counter for each bomb you have in the bottom left corner until nine, that is the maxium amount of bombs you can achieve.
+
+##After Playing UI:
+
+When you complete a stage, defeating the boss, appears a image that gives you some bonus points for each bomb you didn't use in the fight and says wich stage you have pass
+
+![bonus](https://github.com/HeladodePistacho/OUTZONE/blob/master/0162.png)
+
+######Die Screens:
+
+First: When you lose all your lives appears a "GAME OVER" in the middle of the screen and the background progresively change from the level you have died into a black screen.
+
+![](https://github.com/HeladodePistacho/OUTZONE/blob/master/0077.png)
 
 
 
