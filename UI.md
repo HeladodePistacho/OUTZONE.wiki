@@ -42,7 +42,7 @@ This image is used as a visual counter for each bomb you have in the bottom left
 
 ##After Playing UI:
 
-When you complete a stage, defeating the boss, appears a image that gives you some bonus points for each bomb you didn't use in the fight and says wich stage you have pass
+After you complete a stage, defeating the boss, appears a image that gives you some bonus points for each bomb you didn't use in the fight and says wich stage you have pass
 
 ![bonus](https://github.com/HeladodePistacho/OUTZONE/blob/master/0162.png)
 
@@ -52,6 +52,16 @@ First: When you lose all your lives appears a "GAME OVER" in the middle of the s
 
 ![](https://github.com/HeladodePistacho/OUTZONE/blob/master/0077.png)
 
+Second: When the game over have gone, a keyboard appears to register your name with your puntuation into the ranking table if you have reach enought points.
 
+![](https://github.com/HeladodePistacho/OUTZONE/blob/master/0014.png)
+
+Third: If you don't have more credits, after the keyboard screen, a countdown appears asking for credits, if you add some credits you could still playing, if you don't insert it the game will go to the menu screen.
+
+![](https://github.com/HeladodePistacho/OUTZONE/blob/master/Counter.png)
+
+When you finish the game, a screen appears congratulating and encouraging you to pass the game another time.
+
+![](https://github.com/HeladodePistacho/OUTZONE/blob/master/0163.png) 
 
 [[Return to Welcome Page|https://github.com/HeladodePistacho/OUTZONE/wiki/Welcome-Page]]
