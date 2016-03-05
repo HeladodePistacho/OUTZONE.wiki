@@ -7,6 +7,17 @@ The user will play as the strongest cyborg soldier, who have been commissioned t
 
 ##Gameplay:
 
+###Controls:
+
+With the arrows your character moves in eight directions up, down, left, right, and a middle direction between them up-left, up-right, down-left, down right. For the actions we have two buttons, one is for shoot and the other is for activate the bombs. In arcade machine those will be obvious but in the emulator you can use the keys that you want and in a flash version the ones thar are asigned.
+
+When you are playing with the multidirectional mini gun and the super-burner the character looks and shoots where you are moving, if you move to the left the character will shoot to the left, and the mini gun is automatic, you just have to press and hold the shoot button to shoot infinitely.
+
+When you are playing with the fixed three-way shotgun or the super ball the character will always look and shoot to the front. This shotgun is semiautomatic this means that you have to press the shoot button everytime you want to shoot.
+
+The bomb button is used to activate the bombs which destroy everything that is in the screen. It is semiautomatic too, everytime you press the button a bomb will be activated.
+
+
 ##Regular pickups:
 
 ###PowerUp:
@@ -84,7 +95,8 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ![Speedup](https://github.com/HeladodePistacho/OUTZONE/blob/master/Speed_Up.gif)
 
-#Controls: 
+
+
 
 #Analysis of each level: 
 
