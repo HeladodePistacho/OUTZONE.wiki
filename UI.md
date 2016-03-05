@@ -1,6 +1,3 @@
-Analysis of each UI page: attract player, high scores, end game screen, etc.
-
-
 ##Menu:
 
 When you start he game the first screen you see is an advice about the copyright of the arcade machine, the creation year of the game and the development company Toaplan, in this case we have the european version of the arcade.
