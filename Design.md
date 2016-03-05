@@ -142,6 +142,31 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ###Difficulty: Medium
 
+###Enemies:
+
++ Gray robot: The most basic enemy with a medium speed movement and fire rate. Dies with one basic shoot and always is focused to you. Shoot basic enemy bullets.
+
++ Basic Turret: An automatic turret that can rotate 360 grades and have a medium fire rate and dies with two basic shoots. Shoot basic enemy bullets.
+
++ Mechanic Beatle: A flying robot with a mid-size that shoot rockets with a medium fire range. It have a medium life and a fast speed movement. The rockets are slower than basic enemy shoots.
+
++ Golden Turret: An automatic turret that have a fire range of 180 grades, a high fire rate and a medium life. Shoot basic enemy bullets.
+
++ Green robot: An advanced version of the Gray robot whit more live and fire rate. The speed movement is the same. Shoot basic enemy bullets.
+
++ Purple Little Tank: Little tank that can only move in north south east and west direction with a slow movement speed. It shoot basic enemy bullets with a medium fire range.
+
++ Orange Oval Tank: Little size tank with a medium fire range and movement. It can move in all directions and have a medium life. It shoot basic enemy bullets. 
+
++ Big Red Tank: Big armed tank with a large life but it can only move vertically with a very slow speed movement. It shoot medium fire balls in bursts whit high fire rate.
+
++ Blue Turbo Tank: Mid-size tank that can go in any direction with a very high speed movement. It have a medium life and shoot basic enemy bullets with a medium fire range. 
+
++ Red Turbo Tank: The special version of the Blue Turbo Tank whit the difference that when you kill him it drops a power up or a bomb. 
+
++ Giant Red Tank (Boss): Red advanced tank that only can move vertically with different speeds. Is the enemy whit the largest life of the level and have different shoots. It have two machinegun and shoot magic spheres that move making waves.
+
+
 -Energy Pickups:
 
 + At the second level there are a totally of 10 energy contents.
