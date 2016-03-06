@@ -721,7 +721,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ######Controls:
 
-With the arrows your character moves in eight directions up, down, left, right, and a middle direction between them up-left, up-right, down-left, down right. For the actions we have two buttons, one is for shoot and the other is for activate the bombs. In arcade machine those will be obvious but in the emulator you can use the keys that you want and in a flash version the ones thar are asigned.
+With the arrows your character moves in eight directions up, down, left, right, and a middle direction between them up-left, up-right, down-left, down right. For the actions we have two buttons, one is for shoot and the other is for activate the bombs. In arcade machine those will be obvious but in the emulator you can use the keys that you want and in a flash version the ones that are asigned.
 
 When you are playing with the multidirectional mini gun and the super-burner the character looks and shoots where you are moving, if you move to the left the character will shoot to the left, and the mini gun is automatic, you just have to press and hold the shoot button to shoot infinitely.
 
