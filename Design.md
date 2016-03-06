@@ -129,9 +129,11 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Static Turret: Big turret with a high fire range and life points. This turret can’t rotate and only shoots in one direction.  Shoot medium fire balls.
 
-![Static Turret](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/basic_turret.png)
+![Static Turret](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/static_turret.png)
 
 + Golden Turret: An automatic turret that have a fire range of 180 grades, a high fire rate and a medium life. Shoot basic enemy bullets.
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/boss_turret.png)
 
 + Mechanic Beatle: A flying robot with a mid-size that shoot rockets with a medium fire range. It have a medium life and a fast speed movement. The rockets are slower than basic enemy shoots.
 
