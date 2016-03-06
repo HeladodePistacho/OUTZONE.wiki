@@ -787,6 +787,9 @@ In the metal mazes of level 3, check out this area. There's an hidden 5000 point
 
 Pipiru is the Tolplan mascot.  For complete this easter egg, In the first half of level 1, opposite to the red cannon on the right, you'll see 2 holes in the rocks (See picture). At that point, you must be equiped with the 3 way shot to unlock the easter egg.Aim at the smallest of the 2 holes with the left beam of you 3 shot, and you'll see a "pipi" indication appearing. Keep shooting until a large purple creature pops out of the rocks.
 
+![](https://github.com/HeladodePistacho/OUTZONE/blob/master/PIPI1.png) ![](https://github.com/HeladodePistacho/OUTZONE/blob/master/PIPI2.png)
+
+
 ![](https://github.com/HeladodePistacho/OUTZONE/blob/bb21d22b791a021e4a84c46c4cd7a933c0758f0a/pipi2.gif)
 
 Pipiru is harmless and won't damage the ennemies either, it will just float around all over the screen, and it's vulnerable to your shots. After a few shots, it will reduce and start bouncing around, then eventually explode. If you arrive to the end of level 1 and pipiry is still alive you will get 30000 points.
