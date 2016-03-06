@@ -144,7 +144,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/boss.png)
 
 
--Energy Pickups:
+###Energy Pickups:
 
 + At the first level there are a totally of 6 energy contents.
 
@@ -158,7 +158,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Inside the boss scene.
 
--Change Pickups:
+###Change Pickups:
 
 + At the first level there are a totally of 5 energy contents.
 
@@ -225,7 +225,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/68da6c1c003e0788dd4da5f6b7e9c6199570ca30/boss.png)
 
 
--Energy Pickups:
+###Energy Pickups:
 
 + At the second level there are a totally of 10 energy contents.
 
@@ -247,7 +247,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + At the end of the second zone of holes, inside the boss scene.
 
--Change Pickups:
+###Change Pickups:
 
 + At the second level there are a totally of 10 energy contents.
 
@@ -392,7 +392,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ###Difficulty: Hard
 
--Energy Pickups:
+###Energy Pickups:
 
 + At the fourth level there are a totally of 9 energy contents.
 
@@ -415,7 +415,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 + Between the second platform zone and the third labyrinth.
 
 
--Change Pickups:
+###Change Pickups:
 
 + At the fourth level there are a totally of 13 energy contents.
 
@@ -475,7 +475,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/853e71ffd34a09bb898de1246ba8b8de486458ac/boss.png)
 
 
--Energy Pickups:
+###Energy Pickups:
 
 + At the fifth level there are a totally of 9 energy contents.
 
@@ -495,7 +495,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + In the railway platform, inside the boss scene.
 
--Change Pickups:
+###Change Pickups:
 
 + At the fifth level there are a totally of 13 energy contents.
 
@@ -560,7 +560,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/3f17d6c5963913c807bb358d1cc9b1e1f79d414b/boss.png)
 
--Energy Pickups:
+###Energy Pickups:
 
 + At the sixth level there are a totally of 14 energy contents.
 
@@ -590,7 +590,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + At the end of the fourth labyrinth inside the boss scene.
 
--Change Pickups:
+###Change Pickups:
 
 + At the sixth level there are a totally of 13 energy contents.
 
@@ -671,7 +671,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/boss.png)
 
 
--Energy Pickups:
+###Energy Pickups:
 
 + At the seventh level there are a totally of 13 energy contents.
 
@@ -697,7 +697,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + There are three together at the end of the third open field, inside the boss scene.
 	
--Change Pickups:
+###Change Pickups:
 
 + At the seventh level there are a totally of 15 energy contents.
 
