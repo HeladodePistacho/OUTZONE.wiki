@@ -17,12 +17,12 @@ the frenzy of battle.
 
 The evolution of bosses ranges from small to giant bosses. The difference of size with the main character is big. Bosses shows their power with bombs and explosions, automatic guns and lasers, energy weapons, etc… Typical sci-fi weaponry.
 
-The arming of the protagonist evolve too. When we pick up the power ups, our weapons evolve to flame-thrower, superball. Ultimate weapons.
+All enemies has a metal form, there are someone that we can see a biology part of them. Some enemies has a humanoid form, others are like vehicles or spacecrafts.
+
+Arming of the protagonist evolve too. When we pick up the power ups, our weapons evolve to flame-thrower, superball. Ultimate weapons.
 
 ![Burner](https://github.com/HeladodePistacho/OUTZONE/blob/master/im-burner.gif)
 ![Superball](https://github.com/HeladodePistacho/OUTZONE/blob/master/superball.gif)
-
-
 
 ### Level Art:
 
