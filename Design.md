@@ -167,17 +167,17 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Mechanic Beatle: A flying robot with a mid-size that shoot rockets with a medium fire range. It have a medium life and a fast speed movement. The rockets are slower than basic enemy shoots.
 
-+ Golden Turret: An automatic turret that have a fire range of 180 grades, a high fire rate and a medium life. Shoot basic enemy bullets.
++ Golden Turret: An automatic turret that have a fire ratee of 180 grades, a high fire rate and a medium life. Shoot basic enemy bullets.
 
 + Green robot: An advanced version of the Gray robot whit more live and fire rate. The speed movement is the same. Shoot basic enemy bullets.
 
 + Purple Little Tank: Little tank that can only move in north south east and west direction with a slow movement speed. It shoot basic enemy bullets with a medium fire range.
 
-+ Orange Oval Tank: Little size tank with a medium fire range and movement. It can move in all directions and have a medium life. It shoot basic enemy bullets. 
++ Orange Oval Tank: Little size tank with a medium fire rate and movement. It can move in all directions and have a medium life. It shoot basic enemy bullets. 
 
 + Big Red Tank: Big armed tank with a large life but it can only move vertically with a very slow speed movement. It shoot medium fire balls in bursts whit high fire rate.
 
-+ Blue Turbo Tank: Mid-size tank that can go in any direction with a very high speed movement. It have a medium life and shoot basic enemy bullets with a medium fire range. 
++ Blue Turbo Tank: Mid-size tank that can go in any direction with a very high speed movement. It have a medium life and shoot basic enemy bullets with a medium fire rate. 
 
 + Red Turbo Tank: The special version of the Blue Turbo Tank whit the difference that when you kill him it drops a power up or a bomb. 
 
@@ -236,13 +236,13 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Gold Solider: The evolution of the basic robots with simply more life. They shoot basic enemy bullets.
 
-+ Golden Tank: Mid-size tank that only moves horizontally with a medium speed movement. It have a medium life and shoot two basic enemy bullets with a fast fire range.
++ Golden Tank: Mid-size tank that only moves horizontally with a medium speed movement. It have a medium life and shoot two basic enemy bullets with a fast fire rate.
 
 + Large Green Snake: A mechanic snake composed for five spheres it have a high speed movement. Every sphere shoots a basic enemy bullet when the snake jumps out of the lava. 
 
 + Purple Robot: An advanced version of the Gray robot whit more live and fire rate. The speed movement is the same. Shoot basic enemy bullets.
 
-+ Laser Machine (Boss): A big-size tank that really don’t move. It have to lasers that moves and cut the battle zone, then the player have less space for doge the shoots. It shoots fire spirals with a medium speed movement but as they rotate it seems that they go faster. This boss spawns little green tanks that have a medium speed movement and fire range. This tanks die with one basic shoot but this added to the large life of the boss it makes it a little difficult.
++ Laser Machine (Boss): A big-size tank that really don’t move. It have to lasers that moves and cut the battle zone, then the player have less space for doge the shoots. It shoots fire spirals with a medium speed movement but as they rotate it seems that they go faster. This boss spawns little green tanks that have a medium speed movement and fire rate. This tanks die with one basic shoot but this added to the large life of the boss it makes it a little difficult.
 
 
 -Energy Pickups:
@@ -316,7 +316,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Little Green Tanks: Little-size tanks with a shape similar to an ovni. It can move at anyway with a medium speed movement. It have a short life and shoots a shotgun of five basic enemy bullets with a medium fire rate.
 
-+ Green Fly (Boss): A large green fly propelled by rockets with a large life, is not sure that the boss is the enemy with the largest life in this level. It can shoot a half moon bullets that rotate or he gets out his cuirass and gets transformed in a multiple enemy boss. When this boss is out of the cuirass is composed by eight spherical robots that rotate around the main enemy, this robots have knives that rotate around him selves so if you touch any of then you are dead. The main robot have the same rotational knives but bigger. The eight robot change the radius of the rotation around the main at the same time the main robot moves around the battle zone. The difficulty for predict the movements of this boss probably makes it one of the more difficult enemies in the game.
++ Green Fly (Boss): A large green fly propelled by rockets with a late life, is not sure that the boss is the enemy with the largest life in this level. It can shoot a half moon bullets that rotate or he gets out his cuirass and gets transformed in a multiple enemy boss. When this boss is out of the cuirass is composed by eight spherical robots that rotate around the main enemy, this robots have knives that rotate around him selves so if you touch any of then you are dead. The main robot have the same rotational knives but bigger. The eight robot change the radius of the rotation around the main at the same time the main robot moves around the battle zone. The difficulty for predict the movements of this boss probably makes it one of the more difficult enemies in the game.
 
 
 ###Difficulty: Hard
@@ -523,6 +523,27 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 ##Level 7:
 
 ###Difficulty: Insane
+
+###Enemies:
+
++ Gray robot: The most basic enemy with a medium speed movement and fire rate. Dies with one basic shoot and always is focused to you. Shoot basic enemy bullets.
+
++ Red robot: Is the special version of the Gray robot and have the same statistics. So the difference is that when you kill him he drops a power up or a bomb. Shoot basic enemy bullets.
+
++ Blue robot: An advanced version of the Gray robot whit more live and fire rate. The speed movement is the same. Shoot basic enemy bullets.
+
++ Truck: Armored truck that transports inside a total of six enemies. It has a large live but if you kill him before the enemies get out they will not appear.
+
++ Basic Turret: An automatic turret that can rotate 360 grades and have a medium fire rate and dies with two basic shoots. Shoot basic enemy bullets.
+
++ Static Turret: Big turret with a high fire range and life points. This turret can’t rotate and only shoots in one direction.  Shoot medium fire balls.
+
++ Golden Turret: An automatic turret that have a fire range of 180 grades, a high fire rate and a medium life. Shoot basic enemy bullets.
+
++ Mechanic Beatle: A flying robot with a mid-size that shoot rockets with a medium fire range. It have a medium life and a fast speed movement. The rockets are slower than basic enemy shoots.
+
++ Red Armed Beatle (Boss): A mid-size red robot that only can move vertically with a slow speed movement. Is the enemy with more life points of this level and shoots medium fire balls. 
+
 
 -Energy Pickups:
 
