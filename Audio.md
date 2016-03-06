@@ -62,11 +62,11 @@ The next songlist include the information of each track and when its sounds.
 
 026 - [SFX]
 
-027 - [SFX] - missiles launched for enemys
+027 - [SFX] - missiles(projectiles) launched for some enemies
 
 028 - [SFX] - when crash a powerup chest, when die normal enemy, like turrets,flys etc (all, except bosses)
 
-029 - [SFX] - when explodes a Wall,tunnel,”big ernemies”
+029 - [SFX] - when explodes a Wall,tunnel,”big enemies”
 
 030 - [SFX]
 
