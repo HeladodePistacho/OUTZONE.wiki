@@ -748,6 +748,8 @@ When you pass some checkpoints without dying, red enemies will come eventually, 
 
 In some levels there are walls that creates tricky paths. This walls adds a strategy factor: the 3 shot gun is better than the multidirectional mini gun in all the situations except this because the shoots can't pass against the wall, so, you must choose between the guns depending if the next part of the map will have walls or not.
 
+Also the walls can be used as a protection.
+
 ######Checkpoints:
 
 Every level is divided in diferent parts like a part that is a open field and enemies will come from your front or a bridge that limites your horitzontal movement, the holes part, the zones that uses walls to create a path or the boss battles. Every time you pass from a zone to other there is a check point and if the zone is really large it will have some more checkpoints inside
