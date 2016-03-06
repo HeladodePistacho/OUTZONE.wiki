@@ -43,6 +43,13 @@ Third and Fourth levels are very similars, the characters enter the enemy base. 
 ![Level3](https://github.com/HeladodePistacho/OUTZONE/blob/master/level3.gif)
 ![Level4](https://github.com/HeladodePistacho/OUTZONE/blob/master/level4.gif)
 
+The 5th level shows us the little gravity of outer space with that platforms and other obstacles.
 
+![Level5](https://github.com/HeladodePistacho/OUTZONE/blob/master/level5.gif)
+
+The two final levels, 6th and 7th are the more insane levels. They are very stressful and frenzy levels. The difficulty are combined with the death colors of the environments of that stages. This frenzy gets the immersive concentration of the player.
+
+![Level6](https://github.com/HeladodePistacho/OUTZONE/blob/master/OutZone-Stage6.png)
+![Level7](https://github.com/HeladodePistacho/OUTZONE/blob/master/OutZone-Stage7.png)
 
 [[Return to Welcome Page|https://github.com/HeladodePistacho/OUTZONE/wiki/Welcome-Page]]
