@@ -6,9 +6,9 @@ nature and low light shows to player the coldness
 of outer space.
 
 When you progress in the game, the character 
-infiltrates the enemy base and the stages becomes
+infiltrates into the enemy base and the stages becomes
 in very metal environments, technology and 
-structure from of other no-human race.
+structure from a no-human race.
 When the stage is harder and more stressfully the
 colors are more metallic and less cold, to transmit
 the frenzy of battle.
