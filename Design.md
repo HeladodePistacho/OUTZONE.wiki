@@ -767,7 +767,23 @@ FlyinShark plane squadron is from another Tolplan game called Sky Shark. Sky Sha
 
 ######Truxton Ship: 
 
-Truxton ship is from another game of Tolplan called Truxton. Truxton is a vertically scrollin shoot'em up arcade game. For get the Truxton ship you have to arrive at the first metallic wall of the level three with seven bombs.
+Truxton ship is from another game of Tolplan called Truxton. Truxton is a vertically scrollin shoot'em up arcade game. For get the Truxton ship you have to arrive at the first metallic wall of the level three with seven bombs. This is the most usefull easter egg because the Truxton ship shoots a three-way shotgun at the same time that dodges enemy attacks and it have a large life. If a enemy shoot is going to hit you the Truxton ship will move in front of you to stop it. 
+
+######High speed cars:
+
+This is a very unknown easter egg. At several locations, cars may cross the screen at high speed giving lots of points when destroyed. We don't find photos, so the cars cross the screen very fast and is an a surprising event that the player don't expect.
+
+######Hiden 5000 point:
+
+In the metal mazes of level 3, check out this area. There's an hidden 5000 points bonus available simply by walking into the dead-end on the left. Just walk until you reach the point where the 5000 is displayed on the right picture, and you get the bonus.
+
+######Pipiru:
+
+Pipiru is the Tolplan mascot.  For complete this easter egg, In the first half of level 1, opposite to the red cannon on the right, you'll see 2 holes in the rocks (See picture). At that point, you must be equiped with the 3 way shot to unlock the easter egg.Aim at the smallest of the 2 holes with the left beam of you 3 shot, and you'll see a "pipi" indication appearing.  
+
+Keep shooting until a large purple creature pops out of the rocks.Pipiru is harmless and won't damage the ennemies either, it will just float around all over the screen, and it's vulnerable to your shots. After a few shots, it will reduce and start bouncing around, then eventually explode. If you arrive to the end of level 1 and pipiry is still alive you will get 30000 points.
+
+
 
 
 [[Return to Welcome Page|https://github.com/HeladodePistacho/OUTZONE/wiki/Welcome-Page]]
