@@ -1,6 +1,7 @@
 ###Intro
 
-The game is composed on the original rom by 49 audio tracks including the fx tracks and some trash/garbage tracks on the fx section.
+The game is composed on the original rom by 49 audio tracks including the fx tracks.
+
 The original composer is Tatsuya Uemura.
 
 ### Music:
@@ -41,7 +42,7 @@ The next songlist include the information of each track and when its sounds.
 
 016 - [SFX] - launch grenade ?
 
-017 - [SFX] - bad track
+017 - [SFX] - 
 
 018 - [SFX]
 
@@ -57,15 +58,15 @@ The next songlist include the information of each track and when its sounds.
 
 024 - [SFX] - pick up energy
 
-025 - [SFX]
+025 - [SFX] - when especial weapon “ball” fires
 
 026 - [SFX]
 
 027 - [SFX] - missiles launched for enemys
 
-028 - [SFX] - when crash a powerup chest
+028 - [SFX] - when crash a powerup chest, when die normal enemy, like turrets,flys etc (all, except bosses)
 
-029 - [SFX] - when die normal enemy,like turrets,fly's,etc(all, except bosses)
+029 - [SFX] - when explodes a Wall,tunnel,”big ernemies”
 
 030 - [SFX]
 
@@ -77,11 +78,11 @@ The next songlist include the information of each track and when its sounds.
 
 034 - [SFX]
 
-035 - [SFX] - bad track
+035 - [SFX] - 
 
-036 - [SFX] - bad track
+036 - [SFX] - boss3 laser floorsplitter
 
-037 - [SFX] - bad track
+037 - [SFX] - boss3 when floor drop down
 
 038 - [SFX] - points after finish level?
 
@@ -93,9 +94,10 @@ The next songlist include the information of each track and when its sounds.
 
 042 - [SFX]
 
-043 - [SFX] – Splashing letters “OutZone” on the intro.
+043 - [SFX] – while especial weapon ball rotates
 
-044 - [SFX]
+044 - [SFX] - Splashing letters “OutZone” on the intro.
+
 045 - [SFX]
 046 - [SFX]
 047 - [SFX]
