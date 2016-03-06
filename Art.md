@@ -5,8 +5,7 @@ Metal environments, bottomless holes, the little
 nature and low light shows to player the coldness
 of outer space.
 
-On the right we find the map of the first level.
-That’s the easiest map, it’s the map with more 
+The map of the 1st level is the easiest map, it’s the map with more 
 green zones and we can see the dirt of the planet.
 it doesn’t stress the player a lot, like the tranquility
 that has the first level.
@@ -14,14 +13,18 @@ that has the first level.
 When you progress in the game, the character 
 infiltrates the enemy base and the stages becomes
 in very metal environments, technology and 
-structure form of other no-human race.
+structure from of other no-human race.
 When the stage is harder and more stressfully the
 colors are more metallic and less cold, to transmit
 the frenzy of battle.
 
 ### Sprites:
 
-spritesheets that you are going to use in the game for each different element.
+The evolution of bosses ranges from small to giant bosses. The difference of size with the main character is big. Bosses shows their power with bombs and explosions, automatic guns and lasers, energy weapons, etc… Typical sci-fi weaponry.
+
+The arming of the protagonist evolve too. When we pick up the power ups, our weapons evolve to flame-thrower, superball. Ultimate weapons.
+
+
 
 ### Level Art:
 
