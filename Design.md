@@ -281,7 +281,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/5040b7128527d77cd18d76381681021138b9bb8d/gold_robot.png)
 
-+ Golden Tank: Mid-size tank that only moves horizontally with a medium speed movement. It have a medium life and shoot two basic enemy bullets with a fast fire rate.
++ Yellow Tank: Mid-size tank that only move horizontally with a high speed at the same time that shoots two machineguns of basic enemy bullets with a medium fire rate. It have a medium life.
 
 ![g]()
 
@@ -579,23 +579,26 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ###Enemies:
 
-+ Gray robot: The most basic enemy with a medium speed movement and fire rate. Dies with one basic shoot and always is focused to you. Shoot basic enemy bullets.
++ Intense Blue Robot: An advanced version of the Gray robot whit more live, a high fire rate and speed movement.
 
-+ Red robot: Is the special version of the Gray robot and have the same statistics. So the difference is that when you kill him he drops a power up or a bomb. Shoot basic enemy bullets.
++ Mechanic Crab: A mid-size robot with a geometry similar to a crab that shoots advanced enemy bullets with a bad fire rate. It have medium life and only move horizontally with a medium speed.
 
-+ Blue robot: An advanced version of the Gray robot whit more live and fire rate. The speed movement is the same. Shoot basic enemy bullets.
++ Oval Turret: Advanced big-size turret that is fixed in a static part of a conveyor belt and shoots medium fire balls with high fire rate. This enemy don’t have to much life points but is covered by a big wall and probably you will prefer to dodge his fire balls before attack it.
 
-+ Truck: Armored truck that transports inside a total of six enemies. It has a large live but if you kill him before the enemies get out they will not appear.
++ Yellow Tank: Mid-size tank that only move horizontally with a high speed at the same time that shoots two machineguns of basic enemy bullets with a medium fire rate. It have a medium life.
 
-+ Basic Turret: An automatic turret that can rotate 360 grades and have a medium fire rate and dies with two basic shoots. Shoot basic enemy bullets.
++ Blue Advanced Solider: The evolution of Advanced Solider with a higher speed movement, fire rate and life. It shoots basic enemy bullets.
 
-+ Static Turret: Big turret with a high fire range and life points. This turret can’t rotate and only shoots in one direction.  Shoot medium fire balls.
++ Kamikaze Robot: Big-size robot that is on fire at the same time that moves slowly to the north and shoots you medium fire balls with a high fire rate. It have a medium life. 
 
-+ Golden Turret: An automatic turret that have a fire range of 180 grades, a high fire rate and a medium life. Shoot basic enemy bullets.
++ Big Rocket Robot: A big-size golden robot that moves in slowly in south direction while oscillates horizontally using rocket propulsions. It shoots a burst of three rockets that follows the user avatar. This enemy have a medium life but it appear in a zone with traps and this combined with the rockets that follows you, is difficult to defeat and sometimes you will prefer to dodge it.
 
-+ Mechanic Beatle: A flying robot with a mid-size that shoot rockets with a medium fire range. It have a medium life and a fast speed movement. The rockets are slower than basic enemy shoots.
++ Golden Laser Robot: A big-size golden robot that shoots lasers with a medium fire rate and moves with a medium speed to any direction. It have a large life.
 
-+ Red Armed Beatle (Boss): A mid-size red robot that only can move vertically with a slow speed movement. Is the enemy with more life points of this level and shoots medium fire balls. 
++ Static Rocket Launcher: Mid-size rocket launcher that is fixed in one direction but shoots green rockets that follows the user avatar. It have a medium life.
+
++ Heli Robot: A mid-size robot that really don’t moves and only oscillates. It shoots medium fire balls with a high fire rate and have a short life.
+
 
 
 -Energy Pickups:
