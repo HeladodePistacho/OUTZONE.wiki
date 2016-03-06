@@ -4,43 +4,6 @@ OutZone show us a future full of alien invasions. In a.d. 2095 (21st century end
 
 The user will play as the strongest cyborg soldier, who have been commissioned to the legendary space death squad. The mission is rescue your comrades and shuttle craft form the Out Zone.
 
-
-##Gameplay:
-
-######Character:
-
-Every time the character gets hitted by a pojectile or an enemy, he loses a life and have to restart from a checkpoint behind. His movement is limitted, sometimes the floor  has holes and the main character can fall down in this holes, also the character has colisions with the walls and he can just move forward, he can't return to earliest stages instead of dying and starting in the checkpoint.
-
-The character can also dies if the energy bar is empty, this will happen if the character tooks to much time to pass an stage, to regenerate the energy bar you have to take energy from the boxes in the level or defeating the final boss of each level.
-When the player loses all his lives he will respawn two checkpoints before the point he died and will lose a credit, if he hasn't more credits the game will return to the main menu.
-
-######Non-Character:
-
-Enemies will try to destroy the main character, there are two types of enemies, the ones that shoot to the character and the ones that shoot in some directions. When the enemies get out from the screen because the player has move they automatically disapear and can't shoot from behind or chase the hero. There are enemies that can't move like the turrets and the ones that actually can like the basic enemies from the beginning.
-
-When the character arrives at the end of a stage he has to fight against a boss, when the battle beggin is the only moment the camera moves individually and stays fixed until the fight ends.
-
-When you pass some checkpoints without dying, red enemies will come eventually, those enemies let a power up when they die
-
-######Walls: 
-
-In some levels there are walls that creates tricky paths. This walls adds a strategy factor: the 3 shot gun is better than the multidirectional mini gun in all the situations except this because the shoots can't pass against the wall, so, you must choose between the guns depending if the next part of the map will have walls or not.
-
-######Checkpoints:
-
-Every level is divided in diferent parts like a part that is a open field and enemies will come from your front or a bridge that limites your horitzontal movement, the holes part, the zones that uses walls to create a path or the boss battles. Every time you pass from a zone to other there is a check point and if the zone is really large it will have some more checkpoints inside
-
-###Controls:
-
-With the arrows your character moves in eight directions up, down, left, right, and a middle direction between them up-left, up-right, down-left, down right. For the actions we have two buttons, one is for shoot and the other is for activate the bombs. In arcade machine those will be obvious but in the emulator you can use the keys that you want and in a flash version the ones thar are asigned.
-
-When you are playing with the multidirectional mini gun and the super-burner the character looks and shoots where you are moving, if you move to the left the character will shoot to the left, and the mini gun is automatic, you just have to press and hold the shoot button to shoot infinitely.
-
-When you are playing with the fixed three-way shotgun or the super ball the character will always look and shoot to the front. This shotgun is semiautomatic this means that you have to press the shoot button everytime you want to shoot.
-
-The bomb button is used to activate the bombs which destroy everything that is in the screen. It is semiautomatic too, everytime you press the button a bomb will be activated.
-
-
 ##Regular pickups:
 
 ###PowerUp:
@@ -752,5 +715,39 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + At the end of the third open field, inside the boss scene.
 
+##Gameplay:
+
+######Character:
+
+Every time the character gets hitted by a pojectile or an enemy, he loses a life and have to restart from a checkpoint behind. His movement is limitted, sometimes the floor  has holes and the main character can fall down in this holes, also the character has colisions with the walls and he can just move forward, he can't return to earliest stages instead of dying and starting in the checkpoint.
+
+The character can also dies if the energy bar is empty, this will happen if the character tooks to much time to pass an stage, to regenerate the energy bar you have to take energy from the boxes in the level or defeating the final boss of each level.
+When the player loses all his lives he will respawn two checkpoints before the point he died and will lose a credit, if he hasn't more credits the game will return to the main menu.
+
+######Non-Character:
+
+Enemies will try to destroy the main character, there are two types of enemies, the ones that shoot to the character and the ones that shoot in some directions. When the enemies get out from the screen because the player has move they automatically disapear and can't shoot from behind or chase the hero. There are enemies that can't move like the turrets and the ones that actually can like the basic enemies from the beginning.
+
+When the character arrives at the end of a stage he has to fight against a boss, when the battle beggin is the only moment the camera moves individually and stays fixed until the fight ends.
+
+When you pass some checkpoints without dying, red enemies will come eventually, those enemies let a power up when they die
+
+######Walls: 
+
+In some levels there are walls that creates tricky paths. This walls adds a strategy factor: the 3 shot gun is better than the multidirectional mini gun in all the situations except this because the shoots can't pass against the wall, so, you must choose between the guns depending if the next part of the map will have walls or not.
+
+######Checkpoints:
+
+Every level is divided in diferent parts like a part that is a open field and enemies will come from your front or a bridge that limites your horitzontal movement, the holes part, the zones that uses walls to create a path or the boss battles. Every time you pass from a zone to other there is a check point and if the zone is really large it will have some more checkpoints inside
+
+###Controls:
+
+With the arrows your character moves in eight directions up, down, left, right, and a middle direction between them up-left, up-right, down-left, down right. For the actions we have two buttons, one is for shoot and the other is for activate the bombs. In arcade machine those will be obvious but in the emulator you can use the keys that you want and in a flash version the ones thar are asigned.
+
+When you are playing with the multidirectional mini gun and the super-burner the character looks and shoots where you are moving, if you move to the left the character will shoot to the left, and the mini gun is automatic, you just have to press and hold the shoot button to shoot infinitely.
+
+When you are playing with the fixed three-way shotgun or the super ball the character will always look and shoot to the front. This shotgun is semiautomatic this means that you have to press the shoot button everytime you want to shoot.
+
+The bomb button is used to activate the bombs which destroy everything that is in the screen. It is semiautomatic too, everytime you press the button a bomb will be activated.
 
 [[Return to Welcome Page|https://github.com/HeladodePistacho/OUTZONE/wiki/Welcome-Page]]
