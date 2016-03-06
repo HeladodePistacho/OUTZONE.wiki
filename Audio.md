@@ -48,7 +48,7 @@ The next songlist include the information of each track and when its sounds.
 
 019 - [SFX]
 
-020 - [SFX]
+020 - [SFX] - same track 44
 
 021 - [SFX] - pick up grenade
 
