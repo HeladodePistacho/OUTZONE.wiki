@@ -109,13 +109,23 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Gray robot: The most basic enemy with a medium speed movement and fire rate. Dies with one basic shoot and always is focused to you. Shoot basic enemy bullets.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/gray_robot.png)
+
 + Red robot: Is the special version of the Gray robot and have the same statistics. So the difference is that when you kill him he drops a power up or a bomb. Shoot basic enemy bullets.
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/red_robot.png)
 
 + Blue robot: An advanced version of the Gray robot whit more live and fire rate. The speed movement is the same. Shoot basic enemy bullets.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/blue_robot.png)
+
 + Truck: Armored truck that transports inside a total of six enemies. It has a large live but if you kill him before the enemies get out they will not appear.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/truck.png)
+
 + Basic Turret: An automatic turret that can rotate 360 grades and have a medium fire rate and dies with two basic shoots. Shoot basic enemy bullets.
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/basic_turret.png)
 
 + Static Turret: Big turret with a high fire range and life points. This turret can’t rotate and only shoots in one direction.  Shoot medium fire balls.
 
@@ -125,7 +135,11 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Mechanic Beatle: A flying robot with a mid-size that shoot rockets with a medium fire range. It have a medium life and a fast speed movement. The rockets are slower than basic enemy shoots.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/rocket_enemy.png)
+
 + Red Armed Beatle (Boss): A mid-size red robot that only can move vertically with a slow speed movement. Is the enemy with more life points of this level and shoots medium fire balls. 
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/boss.png)
 
 
 -Energy Pickups:
