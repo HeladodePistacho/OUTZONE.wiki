@@ -7,21 +7,28 @@ The user will play as the strongest cyborg soldier, who have been commissioned t
 
 ##Gameplay:
 
-Character:
+######Character:
 
-Every time the character gets hitted by a pojectile or an enemy, he loses a life and have to restart from a checkpoint behind. His movement is limitted sometimes, the floor in some levels has holes and the main character can fall down in that holes, also the character has colisions with the walls, and he can just move forward, he can't return to earliest stages instead of dying and starting in the checkpoint.
+Every time the character gets hitted by a pojectile or an enemy, he loses a life and have to restart from a checkpoint behind. His movement is limitted, sometimes the floor  has holes and the main character can fall down in this holes, also the character has colisions with the walls and he can just move forward, he can't return to earliest stages instead of dying and starting in the checkpoint.
 
-The character can also dies if the energy bar is empty, this will happen if the character tooks to much time to pass an stage 
+The character can also dies if the energy bar is empty, this will happen if the character tooks to much time to pass an stage, to regenerate the energy bar you have to take energy from the boxes in the level or defeating the final boss of each level.
+When the player loses all his lives he will respawn two checkpoints before the point he died and will lose a credit, if he hasn't more credits the game will return to the main menu.
 
-Non-Character:
+######Non-Character:
 
 Enemies will try to destroy the main character, there are two types of enemies, the ones that shoot to the character and the ones that shoot in some directions. When the enemies get out from the screen because the player has move they automatically disapear and can't shoot from behind or chase the hero. There are enemies that can't move like the turrets and the ones that actually can like the basic enemies from the beginning.
 
 When the character arrives at the end of a stage he has to fight against a boss, when the battle beggin is the only moment the camera moves individually and stays fixed until the fight ends.
 
-Walls: 
+When you pass some checkpoints without dying, red enemies will come eventually, those enemies let a power up when they die
+
+######Walls: 
 
 In some levels there are walls that creates tricky paths. This walls adds a strategy factor: the 3 shot gun is better than the multidirectional mini gun in all the situations except this because the shoots can't pass against the wall, so, you must choose between the guns depending if the next part of the map will have walls or not.
+
+######Checkpoints:
+
+Every level is divided in diferent parts like a part that is a open field and enemies will come from your front or a bridge that limites your horitzontal movement, the holes part, the zones that uses walls to create a path or the boss battles. Every time you pass from a zone to other there is a check point and if the zone is really large it will have some more checkpoints inside
 
 ###Controls:
 
