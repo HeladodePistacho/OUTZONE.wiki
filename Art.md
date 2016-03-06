@@ -38,4 +38,8 @@ More stress, more to feeling dangerous.
 
 ![Level2](https://github.com/HeladodePistacho/OUTZONE/blob/master/level2.gif)
 
+Third level, characters enter the enemy base. Holes with lava, labyrinths of metal, halls lasers. A lot of obstacles in battle.
+
+![Level3](https://github.com/HeladodePistacho/OUTZONE/blob/master/level3.gif)
+
 [[Return to Welcome Page|https://github.com/HeladodePistacho/OUTZONE/wiki/Welcome-Page]]
