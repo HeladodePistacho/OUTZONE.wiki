@@ -759,5 +759,15 @@ Also the walls can be used as a protection.
 Every level is divided in diferent parts like a part that is a open field and enemies will come from your front or a bridge that limites your horitzontal movement, the holes part, the zones that uses walls to create a path or the boss battles. Every time you pass from a zone to other there is a check point and if the zone is really large it will have some more checkpoints inside
 
 
+###Easter Eggs:
+
+######FlyingShark squadron: 
+
+FlyinShark plane squadron is from another Tolplan game called Sky Shark. Sky Shark is a verticall scrolling shooter arcade game. This easter egg can apear at the beggining of the second level but noone nows what is the metod for revivie the FlyingShark plane squadron. FlyingShark planes die with one enemy hit and shoots vertically with any kind of focus.
+
+######Truxton Ship: 
+
+Truxton ship is from another game of Tolplan called Truxton. Truxton is a vertically scrollin shoot'em up arcade game. For get the Truxton ship you have to arrive at the first metallic wall of the level three with seven bombs.
+
 
 [[Return to Welcome Page|https://github.com/HeladodePistacho/OUTZONE/wiki/Welcome-Page]]
