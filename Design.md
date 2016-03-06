@@ -6,14 +6,14 @@ The user will play as the strongest cyborg soldier, who have been commissioned t
 
 ##Regular pickups:
 
-###PowerUp:
+######PowerUp:
 
 A notable upgrade for the weapon that the player is using at the moment he get it. Normal weapons can be upgraded three times and super weapons cannot be upgraded. The Power up change the damage and the bullets of the weapon upgraded.
 
 ![powerup](https://github.com/HeladodePistacho/OUTZONE/blob/master/powerup.gif)
 
 
-###Bomb:
+######Bomb:
 
 Every player starts with three bombs and can get a max number of ten. Every bomb pickup adds one to your total bombs.
 
@@ -21,14 +21,14 @@ Every player starts with three bombs and can get a max number of ten. Every bomb
 
 Simple Powerups and bombs appear by destroying various enemies, at semi-random locations in the game. Enemies that deliver bonuses usually appear as the only red enemy in a squadron. But sometimes there are other enemies that also offer pickups.
 
-###Energy Boxes:
+######Energy Boxes:
 
 This futuristic box contains an Energy recharge. Energy recharges are the most important object of the game. So this objects wouldn’t give you upgrades or extra lives but will partially restore your energy bar, in other words your life. If your energy tank is empty before finish the level your character will start to go slower and finally die.
 
 ![Energy content](https://github.com/HeladodePistacho/OUTZONE/blob/master/contain-en.gif)*
 ![Energy](https://github.com/HeladodePistacho/OUTZONE/blob/master/energy.gif)
 
-###Change Boxes:
+######Change Boxes:
 
 This metallic box contains a Change object. This object change the multidirectional mini gun for the fixed three-way shotgun or the reverse. Here is where the player have to choose between a more focus damaging machinegun useful in some scenes or a large rang but less damaging shotgun useful in other scenes like open fields.
 
@@ -41,41 +41,41 @@ Energy and Change contents appear at specific zones of the maps and if you die t
 
 Apart from the regular pickups there are 6 extra bonuses that randomly appear like PowerUp and Bomb but Super pickups have a little chance to appear so you have to be fortunate to get some of them and is practically impossible find all in only one party.
 
-##Super Weapons:
+###Super Weapons:
 
-###Super Burner:
+######Super Burner:
 
 This is a giant flame-thrower that burns everything inside his range but weapon have the shortest range of all the game so pickup it is a bad idea. Super Burner can only be useful at the first map but if you get it in a boss scene or in a labyrinth you are dead because have more range than you.
 
 ![Superburner](https://github.com/HeladodePistacho/OUTZONE/blob/master/Super_Burner.gif)
 
-###Super Ball:
+######Super Ball:
 
 This is the most powerful weapon but is difficult to control. Keep the fire button pressed and the super ball will turn around the player at a fixed radius. The distance between the player and the ball can seem insufficient for be useful but if you release the attack button the ball will go straight forward. So in the same weapon you have like a mortal medium range shield and a powerful gun of energy balls with infinite range. This weapon is useful in all the levels but specially in the boss scenes where if you dominate the weapon defeat the boss will be a cinch.
 
 ![Superball](https://github.com/HeladodePistacho/OUTZONE/blob/master/Super_Ball.gif)
 
-##Super Poweups:
+###Super Poweups:
 
-###Shield: 
+######Shield: 
 
 This super powerup can initially be confused with the super ball because colors and shapes are so close. If you want to play more peacefully shield is your super powerup. Shield protects you from one hit shoot but the problem is that don’t protect you from fall down in a hole se be careful from level two.
 
 ![shield](https://github.com/HeladodePistacho/OUTZONE/blob/master/Super_Shield.gif)
 
-###1UP:
+######1UP:
 
 This super powerup is a classic of arcade machines where the user lives cost money. 1UP simply gives one more live to your character. This super powerup is the most difficult to find.
 
 ![1up](https://github.com/HeladodePistacho/OUTZONE/blob/master/1UP.gif)
 
-###Energy Extend:
+######Energy Extend:
 
 This is a passive super powerup that upgrades your energy bar and extend its capacity. So with energy extend you have more time to complete the level. This super powerup combined with shield will convert the game into a simple walk dodging bullets.
 
 ![Energy extend](https://github.com/HeladodePistacho/OUTZONE/blob/master/Energy_Extend.gif)
 
-###Speed Up:
+######Speed Up:
 
 This super powerup is the only that don’t have a really random drop. Speed Up is normally dropped in the mechanical snakes area at level four. If you pickup it be carefully because is a real booster and can make you lose the control of your character. It can be useful at open field zones but at platforms and labyrinths the game becomes more challenging.
 
@@ -89,9 +89,9 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ##Level 1:
 
-###Difficulty: Easy
+######Difficulty: Easy
 
-###Enemies:
+######Enemies:
 
 + Gray robot: The most basic enemy with a medium speed movement and fire rate. Dies with one basic shoot and always is focused to you. Shoot basic enemy bullets.
 
@@ -130,7 +130,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/boss.png)
 
 
-###Energy Pickups:
+######Energy Pickups:
 
 + At the first level there are a totally of 6 energy contents.
 
@@ -144,7 +144,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Inside the boss scene.
 
-###Change Pickups:
+######Change Pickups:
 
 + At the first level there are a totally of 5 energy contents.
 
@@ -161,9 +161,9 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ##Level 2:
 
-###Difficulty: Medium
+######Difficulty: Medium
 
-###Enemies:
+######Enemies:
 
 + Gray robot: The most basic enemy with a medium speed movement and fire rate. Dies with one basic shoot and always is focused to you. Shoot basic enemy bullets.
 
@@ -211,7 +211,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/68da6c1c003e0788dd4da5f6b7e9c6199570ca30/boss.png)
 
 
-###Energy Pickups:
+######Energy Pickups:
 
 + At the second level there are a totally of 10 energy contents.
 
@@ -233,7 +233,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + At the end of the second zone of holes, inside the boss scene.
 
-###Change Pickups:
+######Change Pickups:
 
 + At the second level there are a totally of 10 energy contents.
 
@@ -255,9 +255,9 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ##Level 3:
 
-###Difficulty: Medium
+######Difficulty: Medium
 
-###Enemies:
+######Enemies:
 
 + Grey Armed Tank: Mid-size tank with a medium speed movement. It have a metal cuirass that break when you shoot it and the enemy enter in an offensive mode. This enemy with cuirass shoots a triple way shotgun of blue bullets and without the cuirass it shoots bursts of four basic enemy bullets.
 
@@ -284,7 +284,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/5040b7128527d77cd18d76381681021138b9bb8d/boss.png)
 
 
-###Energy Pickups:
+######Energy Pickups:
 
 + At the third level there are a totally of 10 energy contents.
 
@@ -308,7 +308,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + At the end of the second magma holes zone, inside the boss scene.
 
-###Change Pickups:
+######Change Pickups:
 
 + At the third level there are a totally of 12 energy contents.
 
@@ -337,7 +337,9 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ##Level 4:
 
-##Enemies:
+######Difficulty: Hard
+
+######Enemies:
 
 + Gold Solider: The evolution of the basic robots with simply more life. They shoot basic enemy bullets.
 
@@ -376,9 +378,9 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/ae2dbe24c5021a03561117bc72c086224c96c838/boss.png)
 
 
-###Difficulty: Hard
+######Difficulty: Hard
 
-###Energy Pickups:
+######Energy Pickups:
 
 + At the fourth level there are a totally of 9 energy contents.
 
@@ -401,7 +403,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 + Between the second platform zone and the third labyrinth.
 
 
-###Change Pickups:
+######Change Pickups:
 
 + At the fourth level there are a totally of 13 energy contents.
 
@@ -432,9 +434,9 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ##Level 5:
 
-###Difficulty: Hard
+######Difficulty: Hard
 
-###Enemies:
+######Enemies:
 
 + Gray robot: The most basic enemy with a medium speed movement and fire rate. Dies with one basic shoot and always is focused to you. Shoot basic enemy bullets.
 
@@ -461,7 +463,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/853e71ffd34a09bb898de1246ba8b8de486458ac/boss.png)
 
 
-###Energy Pickups:
+######Energy Pickups:
 
 + At the fifth level there are a totally of 9 energy contents.
 
@@ -481,7 +483,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + In the railway platform, inside the boss scene.
 
-###Change Pickups:
+######Change Pickups:
 
 + At the fifth level there are a totally of 13 energy contents.
 
@@ -506,9 +508,9 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ##Level 6:
 
-###Difficulty: Advanced
+######Difficulty: Advanced
 
-###Enemies: 
+######Enemies: 
 
 + Little Green Tank: Little-size tanks with a shape similar to an ovni. It can move at anyway with a medium speed movement. It have a short life and shoots a shotgun of five basic enemy bullets with a medium fire rate.
 
@@ -546,7 +548,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/3f17d6c5963913c807bb358d1cc9b1e1f79d414b/boss.png)
 
-###Energy Pickups:
+######Energy Pickups:
 
 + At the sixth level there are a totally of 14 energy contents.
 
@@ -576,7 +578,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + At the end of the fourth labyrinth inside the boss scene.
 
-###Change Pickups:
+######Change Pickups:
 
 + At the sixth level there are a totally of 13 energy contents.
 
@@ -608,9 +610,9 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 ##Level 7:
 
-###Difficulty: Insane
+######Difficulty: Insane
 
-###Enemies:
+######Enemies:
 
 + Intense Blue Robot: An advanced version of the Gray robot whit more live, a high fire rate and speed movement.
 
@@ -657,7 +659,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/boss.png)
 
 
-###Energy Pickups:
+######Energy Pickups:
 
 + At the seventh level there are a totally of 13 energy contents.
 
@@ -683,7 +685,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + There are three together at the end of the third open field, inside the boss scene.
 	
-###Change Pickups:
+######Change Pickups:
 
 + At the seventh level there are a totally of 15 energy contents.
 
