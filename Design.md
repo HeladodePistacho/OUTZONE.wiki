@@ -765,9 +765,13 @@ Every level is divided in diferent parts like a part that is a open field and en
 
 FlyinShark plane squadron is from another Tolplan game called Sky Shark. Sky Shark is a verticall scrolling shooter arcade game. This easter egg can apear at the beggining of the second level but noone nows what is the metod for revivie the FlyingShark plane squadron. FlyingShark planes die with one enemy hit and shoots vertically with any kind of focus.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/bb21d22b791a021e4a84c46c4cd7a933c0758f0a/256px-SkyShark_arcadeflyer.png)
+
 ######Truxton Ship: 
 
 Truxton ship is from another game of Tolplan called Truxton. Truxton is a vertically scrollin shoot'em up arcade game. For get the Truxton ship you have to arrive at the first metallic wall of the level three with seven bombs. This is the most usefull easter egg because the Truxton ship shoots a three-way shotgun at the same time that dodges enemy attacks and it have a large life. If a enemy shoot is going to hit you the Truxton ship will move in front of you to stop it. 
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/bb21d22b791a021e4a84c46c4cd7a933c0758f0a/truxtonmd.jpg)
 
 ######High speed cars:
 
@@ -775,13 +779,17 @@ This is a very unknown easter egg. At several locations, cars may cross the scre
 
 ######Hiden 5000 point:
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/bb21d22b791a021e4a84c46c4cd7a933c0758f0a/5000-2.gif)
+
 In the metal mazes of level 3, check out this area. There's an hidden 5000 points bonus available simply by walking into the dead-end on the left. Just walk until you reach the point where the 5000 is displayed on the right picture, and you get the bonus.
 
 ######Pipiru:
 
-Pipiru is the Tolplan mascot.  For complete this easter egg, In the first half of level 1, opposite to the red cannon on the right, you'll see 2 holes in the rocks (See picture). At that point, you must be equiped with the 3 way shot to unlock the easter egg.Aim at the smallest of the 2 holes with the left beam of you 3 shot, and you'll see a "pipi" indication appearing.  
+Pipiru is the Tolplan mascot.  For complete this easter egg, In the first half of level 1, opposite to the red cannon on the right, you'll see 2 holes in the rocks (See picture). At that point, you must be equiped with the 3 way shot to unlock the easter egg.Aim at the smallest of the 2 holes with the left beam of you 3 shot, and you'll see a "pipi" indication appearing. Keep shooting until a large purple creature pops out of the rocks.
 
-Keep shooting until a large purple creature pops out of the rocks.Pipiru is harmless and won't damage the ennemies either, it will just float around all over the screen, and it's vulnerable to your shots. After a few shots, it will reduce and start bouncing around, then eventually explode. If you arrive to the end of level 1 and pipiry is still alive you will get 30000 points.
+![](https://github.com/HeladodePistacho/OUTZONE/blob/bb21d22b791a021e4a84c46c4cd7a933c0758f0a/pipi2.gif)
+
+Pipiru is harmless and won't damage the ennemies either, it will just float around all over the screen, and it's vulnerable to your shots. After a few shots, it will reduce and start bouncing around, then eventually explode. If you arrive to the end of level 1 and pipiry is still alive you will get 30000 points.
 
 
 
