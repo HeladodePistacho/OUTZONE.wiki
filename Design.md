@@ -298,7 +298,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 ![g](https://github.com/HeladodePistacho/OUTZONE/blob/5040b7128527d77cd18d76381681021138b9bb8d/boss.png)
 
 
--Energy Pickups:
+###Energy Pickups:
 
 + At the third level there are a totally of 10 energy contents.
 
@@ -322,7 +322,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + At the end of the second magma holes zone, inside the boss scene.
 
--Change Pickups:
+###Change Pickups:
 
 + At the third level there are a totally of 12 energy contents.
 
