@@ -452,15 +452,27 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Gray robot: The most basic enemy with a medium speed movement and fire rate. Dies with one basic shoot and always is focused to you. Shoot basic enemy bullets.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/gray_robot.png)
+
 + Red robot: Is the special version of the Gray robot and have the same statistics. So the difference is that when you kill him he drops a power up or a bomb. Shoot basic enemy bullets.
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/red_robot.png)
 
 + Large Gray Snake: A very large mechanic snake that moves fast and shoot a triple shotgun laser whit a slow fire rate. It seem a very difficult enemy but it have a short live so if you dodge the first shoot you will probably defeat it. This enemy have the special aspect that the robotic spheres that compose it explode when you damage the enemy. When he have zero spheres dies.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/853e71ffd34a09bb898de1246ba8b8de486458ac/large_snake.png)
+
 + Little Purple Fly: Little-size mechanic fly that only respawns in a railway zone so it have a programed movement that always is the same. For the player seems that Little Purple Fly is a very fast enemy but is important to note that the user avatar is moving too. It shoots a medium purple sphere always at the same time and direction.
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/853e71ffd34a09bb898de1246ba8b8de486458ac/purple_fly.png)
 
 + Little Green Fly: Little-size mechanic fly that only respawns in a railway zone so it have a programed movement that always is the same. For the player seems that Little Green Fly is a very fast enemy but is important to note that the user avatar is moving too, so it is an enemy with slowly movement. It shoots a medium purple sphere always at the same time and direction.
 
-+ Blue Fly: Large mechanic fly that simply moves horizontally at the same time oscillates vertically. It have two canyons that shoot large bullets with a high fire rate, can shoot rockets that follow the avatar, and finally can respawn little purple fly’s. Blue Fly have a large life but a short life in the boss rank. The main difficulty of this boss is dodge the large bullets at the same time the rockets come for you. 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/853e71ffd34a09bb898de1246ba8b8de486458ac/green_fly.png)
+
++ Blue Fly (Boss): Large mechanic fly that simply moves horizontally at the same time oscillates vertically. It have two canyons that shoot large bullets with a high fire rate, can shoot rockets that follow the avatar, and finally can respawn little purple fly’s. Blue Fly have a large life but a short life in the boss rank. The main difficulty of this boss is dodge the large bullets at the same time the rockets come for you. 
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/853e71ffd34a09bb898de1246ba8b8de486458ac/boss.png)
 
 
 -Energy Pickups:
