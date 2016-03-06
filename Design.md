@@ -355,39 +355,39 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Gold Solider: The evolution of the basic robots with simply more life. They shoot basic enemy bullets.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/5040b7128527d77cd18d76381681021138b9bb8d/gold_robot.png)
 
 + Green Solider: The evolution of the basic robots with simply more life. They shoot basic enemy bullets. 
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/ae2dbe24c5021a03561117bc72c086224c96c838/green_gold_robot.png)
 
 + Green Tank: A mid-size tank with oval shape. It can only move horizontally with a medium speed movement. It have a medium life and shoot two rockets with medium fire rate.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/ae2dbe24c5021a03561117bc72c086224c96c838/green_tank.png)
 
-+ Double Machines: This is a mid-size enemy that it seems to be two little tanks welded. It can move in any way with a medium speed movement and shoots two large bullets with a medium fire rate or a shotgun of four medium fire balls. It have a big life.
++ Double Blue Tank: This is a mid-size enemy that it seems to be two little tanks welded. It can move in any way with a medium speed movement and shoots two large bullets with a medium fire rate or a shotgun of four medium fire balls. It have a big life.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/ae2dbe24c5021a03561117bc72c086224c96c838/doublle_blue_tank.png)
 
 + Advanced Turret: A big-size turret that can rotate 360 grades and shoots medium fire balls with a high fire rate. It have a big life.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/ae2dbe24c5021a03561117bc72c086224c96c838/oval_tank.png)
 
 + Purple Railway Machine: A big-size machine that shoots lasers with a medium fire rate and have a big life. It can’t rotate or move, so is fixed in a railway wagon.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/ae2dbe24c5021a03561117bc72c086224c96c838/purple_rayl_tank.png)
 
 + Golden Railway Machine: A big-size machine that shoots constantly medium fire balls with a high fire rate. It don’t moves or rotate, so is fixed in a railway wagon. It have a very large live and this combined with the constant fire makes it a dangerous enemy.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/ae2dbe24c5021a03561117bc72c086224c96c838/gold_rayl_tank.png)
 
 + Little Green Tanks: Little-size tanks with a shape similar to an ovni. It can move at anyway with a medium speed movement. It have a short life and shoots a shotgun of five basic enemy bullets with a medium fire rate.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/ae2dbe24c5021a03561117bc72c086224c96c838/little_green_tank.png)
 
 + Green Fly (Boss): A large green fly propelled by rockets with a late life, is not sure that the boss is the enemy with the largest life in this level. It can shoot a half moon bullets that rotate or he gets out his cuirass and gets transformed in a multiple enemy boss. When this boss is out of the cuirass is composed by eight spherical robots that rotate around the main enemy, this robots have knives that rotate around him selves so if you touch any of then you are dead. The main robot have the same rotational knives but bigger. The eight robot change the radius of the rotation around the main at the same time the main robot moves around the battle zone. The difficulty for predict the movements of this boss probably makes it one of the more difficult enemies in the game.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/ae2dbe24c5021a03561117bc72c086224c96c838/boss.png)
 
 
 ###Difficulty: Hard
