@@ -24,7 +24,7 @@ The evolution of bosses ranges from small to giant bosses. The difference of siz
 
 The arming of the protagonist evolve too. When we pick up the power ups, our weapons evolve to flame-thrower, superball. Ultimate weapons.
 
-![Burner](OUTZONE/im-burner.gif)
+![Burner](http.github.com/OUTZONE/im-burner.gif)
 
 
 
