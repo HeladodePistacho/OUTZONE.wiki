@@ -33,4 +33,9 @@ that has the first level.
 
 ![Level1](https://github.com/HeladodePistacho/OUTZONE/blob/master/level1.gif)
 
+The 2nd level si similar to the first, but there are zones with bottomless holes that we can see the void of space.
+More stress, more to feeling dangerous.
+
+![Level2](https://github.com/HeladodePistacho/OUTZONE/blob/master/level2.gif)
+
 [[Return to Welcome Page|https://github.com/HeladodePistacho/OUTZONE/wiki/Welcome-Page]]
