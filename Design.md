@@ -283,7 +283,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Yellow Tank: Mid-size tank that only move horizontally with a high speed at the same time that shoots two machineguns of basic enemy bullets with a medium fire rate. It have a medium life.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/yellow_tank.png)
 
 + Green Snake: A mechanic snake composed for five spheres it have a high speed movement. Every sphere shoots a basic enemy bullet when the snake jumps out of the lava.
 
@@ -628,24 +628,47 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Intense Blue Robot: An advanced version of the Gray robot whit more live, a high fire rate and speed movement.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/blue_advanced_soilder.png)
+
 + Mechanic Crab: A mid-size robot with a geometry similar to a crab that shoots advanced enemy bullets with a bad fire rate. It have medium life and only move horizontally with a medium speed.
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/orange_crank.png)
 
 + Oval Turret: Advanced big-size turret that is fixed in a static part of a conveyor belt and shoots medium fire balls with high fire rate. This enemy don’t have to much life points but is covered by a big wall and probably you will prefer to dodge his fire balls before attack it.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/oval_turret.png)
+
 + Yellow Tank: Mid-size tank that only move horizontally with a high speed at the same time that shoots two machineguns of basic enemy bullets with a medium fire rate. It have a medium life.
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/yellow_tank.png)
 
 + Blue Advanced Solider: The evolution of Advanced Solider with a higher speed movement, fire rate and life. It shoots basic enemy bullets.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/blue_advanced_soilder.png)
+
 + Kamikaze Robot: Big-size robot that is on fire at the same time that moves slowly to the north and shoots you medium fire balls with a high fire rate. It have a medium life. 
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/kamikaze.png)
 
 + Big Rocket Robot: A big-size golden robot that moves in slowly in south direction while oscillates horizontally using rocket propulsions. It shoots a burst of three rockets that follows the user avatar. This enemy have a medium life but it appear in a zone with traps and this combined with the rockets that follows you, is difficult to defeat and sometimes you will prefer to dodge it.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/jetpack_robot.png)
+
 + Golden Laser Robot: A big-size golden robot that shoots lasers with a medium fire rate and moves with a medium speed to any direction. It have a large life.
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/golden_laser.png)
 
 + Static Rocket Launcher: Mid-size rocket launcher that is fixed in one direction but shoots green rockets that follows the user avatar. It have a medium life.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/statig_shooter.png)
+
 + Heli Robot: A mid-size robot that really don’t moves and only oscillates. It shoots medium fire balls with a high fire rate and have a short life.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/heli_robot.png)
+
++ Golden Samurai (Boss): This is the biggest enemy in the game and the more complex. It’s an enormous golden robot with a complex geometry and equipped with several weapons. It can shoot a red orb followed by blue big fire balls that focus the user avatar, medium fire balls, two  big laser sables that hit the zone where is the user avatar and green medium fire balls that shoots in diagonal. It have a laser sable in both arms. First unsheathes the sable and then stretch his arm to hit the player. He only use one sable at the same time. Golden Samurai really don’t moves only oscillate but it have a large live so if you don’t arrive with good weapons it will difficult to beat.
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/boss.png)
 
 
 -Energy Pickups:
