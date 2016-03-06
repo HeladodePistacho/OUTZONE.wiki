@@ -789,9 +789,6 @@ Pipiru is the Tolplan mascot.  For complete this easter egg, In the first half o
 
 ![](https://github.com/HeladodePistacho/OUTZONE/blob/master/PIPI1.png) ![](https://github.com/HeladodePistacho/OUTZONE/blob/master/PIPI2.png)
 
-
-![](https://github.com/HeladodePistacho/OUTZONE/blob/bb21d22b791a021e4a84c46c4cd7a933c0758f0a/pipi2.gif)
-
 Pipiru is harmless and won't damage the ennemies either, it will just float around all over the screen, and it's vulnerable to your shots. After a few shots, it will reduce and start bouncing around, then eventually explode. If you arrive to the end of level 1 and pipiry is still alive you will get 30000 points.
 
 
