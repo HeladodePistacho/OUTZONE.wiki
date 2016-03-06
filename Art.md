@@ -5,11 +5,6 @@ Metal environments, bottomless holes, the little
 nature and low light shows to player the coldness
 of outer space.
 
-The map of the 1st level is the easiest map, it’s the map with more 
-green zones and we can see the dirt of the planet.
-it doesn’t stress the player a lot, like the tranquility
-that has the first level.
-
 When you progress in the game, the character 
 infiltrates the enemy base and the stages becomes
 in very metal environments, technology and 
@@ -31,6 +26,11 @@ The arming of the protagonist evolve too. When we pick up the power ups, our wea
 
 ### Level Art:
 
-Analysis of each level art and it’s tileset.
+The map of the 1st level is the easiest map, it’s the map with more 
+green zones and we can see the dirt of the planet.
+it doesn’t stress the player a lot, like the tranquility
+that has the first level.
+
+![Level1](https://github.com/HeladodePistacho/OUTZONE/blob/master/level1.gif)
 
 [[Return to Welcome Page|https://github.com/HeladodePistacho/OUTZONE/wiki/Welcome-Page]]
