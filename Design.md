@@ -526,22 +526,39 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Little Green Tank: Little-size tanks with a shape similar to an ovni. It can move at anyway with a medium speed movement. It have a short life and shoots a shotgun of five basic enemy bullets with a medium fire rate.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/ae2dbe24c5021a03561117bc72c086224c96c838/little_green_tank.png)
+
 + Purple Advanced Solider: The evolution of Advanced Solider with a higher speed movement, fire rate and life. It shoots basic enemy bullets.
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/3f17d6c5963913c807bb358d1cc9b1e1f79d414b/purple_advanced_soilder.png)
 
 + Golden  Advanced Solider: The evolution of Advanced Solider with a higher speed movement, fire rate and life. It shoots basic enemy bullets.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/3f17d6c5963913c807bb358d1cc9b1e1f79d414b/golden_advanced_soilder.png)
+
 + Red Advanced Solider: The evolution of Advanced Solider with a higher speed movement, fire rate and life. It shoots basic enemy bullets. When you defeat it drops a power up a bomb or a superpower up.
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/3f17d6c5963913c807bb358d1cc9b1e1f79d414b/red_advanced_soilder.png)
 
 + Big Orange Tank: Big-size tank that only can move vertically at medium speed. It shoots a burst of eight normal enemy bullets at any direction with a high fire rate. It have a large life. 
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/3f17d6c5963913c807bb358d1cc9b1e1f79d414b/orange_tank.png)
+
 + Mole Turret:  Golden turret that can dodge your bullets when is underground. When the turret gets out of his hole shoots two time a shotgun of three basic enemy bullets. It have short life but is necessary to note that you only can damage it when is uncovered.
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/3f17d6c5963913c807bb358d1cc9b1e1f79d414b/scare_turret.png)
 
 + Offensive Walls: This enemy is similar to a blue wall and gets out from big grey walls. This enemy can dodge your bullets when is inside a hole in the walls from it respawn. It have a short life but for damage it you have to shoot the red spheres. The red spheres really are his weapons and when you destroy all of them the enemy gets fixed and works like another wall from the map that you can use to dodge enemy shoots. It shoots a shotgun of three basic enemy bullets with a medium fire rate from every red sphere. 
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/3f17d6c5963913c807bb358d1cc9b1e1f79d414b/offensive_wall.png)
+
 + Double Machinegun Robot: This is a mid-size orange robot equipped with two machineguns that shoots advanced enemy bullets with a high fire rate, and throws grenades that when  explode shoots six basic enemy bullets. This enemy have a medium life and only can move horizontally with a slow speed.
 
-+ Robotic Shark: Large robot with a geometry similar to a shark. It can use a machinegun that shoots burst of seven medium fire balls or a mechanic punch that follows the user avatar and directs it to the corner. This enemy moves vertically very slowly but his big size helps him because the player don’t have too much space to move. Robotic Shark only can be damaged when his helmed is opened. 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/3f17d6c5963913c807bb358d1cc9b1e1f79d414b/orange_canon.png)
 
++ Robotic Shark (Boss): Large robot with a geometry similar to a shark. It can use a machinegun that shoots burst of seven medium fire balls or a mechanic punch that follows the user avatar and directs it to the corner. This enemy moves vertically very slowly but his big size helps him because the player don’t have too much space to move. Robotic Shark only can be damaged when his helmed is opened. 
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/3f17d6c5963913c807bb358d1cc9b1e1f79d414b/boss.png)
 
 -Energy Pickups:
 
