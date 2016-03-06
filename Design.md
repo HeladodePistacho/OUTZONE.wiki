@@ -738,6 +738,8 @@ His movement is limitted, sometimes the floor has holes and the main character c
 The character can also dies if the energy bar is empty, this will happen if the character tooks to much time to pass an stage, to regenerate the energy bar you have to take energy from the boxes in the level or defeating the final boss of each level.
 When the player loses all his lives he will respawn two checkpoints before the point he died and will lose a credit, if he hasn't more credits the game will return to the main menu.
 
+If the character don't move forward during 5 seconds an arrow with the message go-ahead will appear indicating the directon you have to go.
+
 ######Non-Character:
 
 Enemies will try to destroy the main character, there are two types of enemies, the ones that shoot to the character and the ones that shoot in some directions. When the enemies get out from the screen because the player has move they automatically disapear and can't shoot from behind or chase the hero. There are enemies that can't move like the turrets and the ones that actually can like the basic enemies from the beginning.
