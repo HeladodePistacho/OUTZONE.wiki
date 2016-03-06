@@ -181,39 +181,44 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Gray robot: The most basic enemy with a medium speed movement and fire rate. Dies with one basic shoot and always is focused to you. Shoot basic enemy bullets.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/gray_robot.png)
+
 
 + Basic Turret: An automatic turret that can rotate 360 grades and have a medium fire rate and dies with two basic shoots. Shoot basic enemy bullets.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/basic_turret.png)
 
 + Mechanic Beatle: A flying robot with a mid-size that shoot rockets with a medium fire range. It have a medium life and a fast speed movement. The rockets are slower than basic enemy shoots.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/rocket_enemy.png)
 
 + Golden Turret: An automatic turret that have a fire ratee of 180 grades, a high fire rate and a medium life. Shoot basic enemy bullets.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/c3255d1e4489a7d54d3adc187719ffdbea20d72d/boss_turret.png)
 
 + Green robot: An advanced version of the Gray robot whit more live and fire rate. The speed movement is the same. Shoot basic enemy bullets.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/68da6c1c003e0788dd4da5f6b7e9c6199570ca30/green_robot.png)
 
 + Purple Little Tank: Little tank that can only move in north south east and west direction with a slow movement speed. It shoot basic enemy bullets with a medium fire range.
 
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/68da6c1c003e0788dd4da5f6b7e9c6199570ca30/purple_tank.png)
+
 + Orange Oval Tank: Little size tank with a medium fire rate and movement. It can move in all directions and have a medium life. It shoot basic enemy bullets. 
+
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/68da6c1c003e0788dd4da5f6b7e9c6199570ca30/orange_tank.png)
 
 + Big Red Tank: Big armed tank with a large life but it can only move vertically with a very slow speed movement. It shoot medium fire balls in bursts whit high fire rate.
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/68da6c1c003e0788dd4da5f6b7e9c6199570ca30/red_tank.png)
 
 + Blue Turbo Tank: Mid-size tank that can go in any direction with a very high speed movement. It have a medium life and shoot basic enemy bullets with a medium fire rate. 
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/68da6c1c003e0788dd4da5f6b7e9c6199570ca30/blue_tank.png)
 
 + Red Turbo Tank: The special version of the Blue Turbo Tank whit the difference that when you kill him it drops a power up or a bomb. 
 
-![g]()
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/68da6c1c003e0788dd4da5f6b7e9c6199570ca30/red_rocket_tank.png)
 
 + Giant Red Tank (Boss): Red advanced tank that only can move vertically with different speeds. Is the enemy whit the largest life of the level and have different shoots. It have two machinegun and shoot magic spheres that move making waves.
 
