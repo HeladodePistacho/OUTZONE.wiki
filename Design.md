@@ -616,7 +616,7 @@ This super powerup is the only that don’t have a really random drop. Speed Up 
 
 + Intense Blue Robot: An advanced version of the Gray robot whit more live, a high fire rate and speed movement.
 
-![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/blue_advanced_soilder.png)
+![g](https://github.com/HeladodePistacho/OUTZONE/blob/cee2db9e94c61a7515846327994f742136429faf/blue_robot.png)
 
 + Mechanic Crab: A mid-size robot with a geometry similar to a crab that shoots advanced enemy bullets with a bad fire rate. It have medium life and only move horizontally with a medium speed.
 
